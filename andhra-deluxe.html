@@ -1,0 +1,1890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Andhra Deluxe — Andhra &amp; Telugu Kitchen &amp; Bar in Nottingham</title>
+<meta name="description" content="Andhra Deluxe: authentic Andhra & Telugu heritage cooking in Nottingham — tandoor grills, gongura specialities, biryani and more. Unit 16 Avenue D, NG1 1DX. Order or book on WhatsApp.">
+<meta name="keywords" content="Andhra restaurant Nottingham, Telugu food Nottingham, Indian restaurant NG1, gongura, biryani Nottingham, tandoori Nottingham, South Indian catering Nottingham">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:site_name" content="Andhra Deluxe">
+<meta property="og:title" content="Andhra Deluxe — Andhra & Telugu Kitchen & Bar in Nottingham">
+<meta property="og:description" content="Gongura tang, tandoor smoke and Guntur heat, cooked the way home kitchens in Andhra do it. Unit 16 Avenue D, Nottingham NG1 1DX.">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Andhra Deluxe — Andhra & Telugu Kitchen & Bar in Nottingham">
+<meta name="twitter:description" content="Gongura tang, tandoor smoke and Guntur heat in the heart of Nottingham.">
+
+<!-- Favicon (inline SVG — no extra image file to host) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23180f09' stroke='%23cf9a45' stroke-width='1.2'/%3E%3Cpath d='M20 9c3 4 6 7 6 12a6 6 0 11-12 0c0-5 3-8 6-12z' fill='%23c2452a'/%3E%3Cpath d='M13 26c2-3 3-5 7-5' stroke='%237f9a4c' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- Save your own icon as images/andhradeluxeicon.jpg (a square image, 512x512px works well) next to this file — this line will pick it up automatically once it exists, and browsers will prefer it over the fallback SVG above. -->
+<link rel="icon" type="image/jpeg" href="images/andhradeluxeicon.jpg">
+<meta name="theme-color" content="#180f09">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Structured data: helps Google show address, hours and cuisine type in search results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Andhra Deluxe",
+  "servesCuisine": ["Indian", "South Indian", "Andhra", "Telugu"],
+  "priceRange": "££",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Unit 16 Avenue D",
+    "addressLocality": "Nottingham",
+    "postalCode": "NG1 1DX",
+    "addressCountry": "GB"
+  },
+  "telephone": "+447480191331",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday","Sunday"], "opens": "12:00", "closes": "23:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "12:00", "closes": "24:00"}
+  ],
+  "menu": "#menu"
+}
+</script>
+
+<style>
+  :root{
+    --ink:#180f09;
+    --surface:#221610;
+    --surface-2:#2b1c14;
+    --surface-3:#34231a;
+    --gold:#cf9a45;
+    --gold-dim:#8a6c3a;
+    --chili:#c2452a;
+    --leaf:#7f9a4c;
+    --cream:#f4e9d5;
+    --muted:#b9a68c;
+    --line:rgba(244,233,213,0.14);
+    --line-strong:rgba(244,233,213,0.26);
+    --header-h:74px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .mono{ font-family:'JetBrains Mono', monospace; letter-spacing:0.04em; }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:0.22em;
+    text-transform:uppercase; color:var(--gold); display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{ content:""; width:22px;height:1px;background:var(--chili); display:inline-block; }
+  :focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+
+  .grain{
+    position:fixed; inset:0; pointer-events:none; z-index:0; opacity:0.5; mix-blend-mode:overlay;
+    background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,0.06) 1px, transparent 0);
+    background-size:3px 3px;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:40;
+    backdrop-filter:blur(10px);
+    background:rgba(24,15,9,0.86);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 20px; max-width:1160px; margin:0 auto; gap:12px;
+  }
+  .brand-group{ display:flex; align-items:center; gap:12px; flex:none; min-width:0; }
+  .brand-icon{
+    background:var(--surface); border:1px solid var(--line); border-radius:50%;
+    width:44px; height:44px; flex:none; display:flex; align-items:center; justify-content:center;
+    cursor:pointer; padding:0; transition:border-color .2s ease, transform .2s ease;
+  }
+  .brand-icon:hover{border-color:var(--gold); transform:scale(1.05);}
+  .brand-icon svg{width:26px; height:26px;}
+  .brand-text{ display:flex; flex-direction:column; justify-content:center; text-decoration:none; min-width:0; line-height:1.25; }
+  .brand-name{
+    font-family:'Fraunces', serif; font-weight:600; font-size:19px; letter-spacing:0.01em; color:var(--cream);
+    white-space:nowrap;
+  }
+  .brand-tag{
+    font-family:'JetBrains Mono', monospace; font-size:9.5px; letter-spacing:0.12em; text-transform:uppercase;
+    color:var(--gold-dim); white-space:nowrap; margin-top:2px;
+  }
+  .navlinks{
+    position:fixed; inset:var(--header-h) 0 0 0; background:var(--ink); list-style:none; margin:0; padding:0;
+    display:flex; flex-direction:column; align-items:stretch; padding:28px 22px; gap:16px;
+    transform:translateX(100%); transition:transform 0.3s ease; border-top:1px solid var(--line);
+    overflow-y:auto; z-index:41; width:min(360px, 100%); left:auto; right:0;
+  }
+  .navlinks.open{transform:translateX(0);}
+  .navlinks li{width:100%;}
+  .navlinks a{
+    text-decoration:none; font-size:15px; color:var(--muted); display:block; padding:8px 0;
+    text-transform:uppercase; letter-spacing:0.08em; font-family:'JetBrains Mono',monospace;
+    transition:color 0.2s ease;
+  }
+  .navlinks a:hover{color:var(--gold);}
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--chili); color:var(--cream); text-decoration:none;
+    padding:10px 16px; font-family:'JetBrains Mono',monospace; font-size:12.5px;
+    letter-spacing:0.06em; text-transform:uppercase; border:1px solid var(--chili);
+    transition:background 0.2s ease, color 0.2s ease; white-space:nowrap; flex:none;
+  }
+  .nav-cta:hover{background:transparent; color:var(--chili);}
+  .burger{
+    display:block; background:var(--surface); border:1px solid var(--line); color:var(--cream);
+    width:44px; height:44px; cursor:pointer; flex:none; border-radius:8px; position:relative; z-index:42;
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .burger:hover{border-color:var(--gold-dim);}
+  .burger span{display:block; width:18px; height:2px; background:var(--cream); margin:4px auto; transition:transform .25s ease, opacity .2s ease;}
+  .burger.open{border-color:var(--gold);}
+  .burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger.open span:nth-child(2){opacity:0;}
+  .burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  .nav-actions{
+    margin-top:auto; display:flex; flex-direction:column; gap:10px;
+    padding-top:18px; border-top:1px solid var(--line);
+  }
+  .nav-action-btn{
+    display:flex; align-items:center; gap:10px; padding:14px 16px; border:1px solid var(--line);
+    text-decoration:none; color:var(--cream); font-family:'JetBrains Mono',monospace; font-size:12.5px;
+    text-transform:uppercase; letter-spacing:0.05em; background:var(--surface);
+  }
+  .nav-action-whatsapp{background:var(--chili); border-color:var(--chili); color:var(--cream);}
+
+  @media (max-width:480px){
+    .brand-name{font-size:16px;}
+    .brand-tag{font-size:8.5px;}
+    .brand-icon{width:38px; height:38px;}
+    .brand-icon svg{width:22px; height:22px;}
+    .navlinks{width:100%;}
+  }
+  @media (max-width:360px){
+    .brand-tag{display:none;}
+  }
+
+  /* Tablet & desktop: a compact dropdown anchored under the menu icon, not a full-height side panel */
+  @media (min-width:768px){
+    .navlinks{
+      position:absolute; inset:auto; top:calc(100% + 10px); right:20px; bottom:auto; left:auto;
+      width:300px; max-height:min(70vh, 560px); background:var(--surface); border:1px solid var(--line-strong);
+      border-top:1px solid var(--line-strong); padding:20px; gap:10px;
+      transform:translateY(-10px) scale(0.98); opacity:0; visibility:hidden;
+      transition:transform 0.22s ease, opacity 0.22s ease, visibility 0.22s;
+      box-shadow:0 20px 48px rgba(0,0,0,0.45);
+    }
+    .navlinks.open{transform:translateY(0) scale(1); opacity:1; visibility:visible;}
+    .navlinks a{font-size:13px; padding:9px 4px;}
+    .nav-actions{padding-top:14px;}
+    .nav-action-btn{padding:11px 14px; font-size:11.5px;}
+  }
+
+  /* ---------- Brand modal ---------- */
+  .brand-modal-overlay{
+    position:fixed; inset:0; z-index:100; background:rgba(8,4,2,0.72); backdrop-filter:blur(4px);
+    display:flex; align-items:center; justify-content:center; padding:24px;
+    opacity:0; pointer-events:none; transition:opacity .25s ease;
+  }
+  .brand-modal-overlay.open{opacity:1; pointer-events:auto;}
+  .brand-modal{
+    background:var(--surface); border:1px solid var(--line); max-width:280px; width:100%;
+    padding:40px; text-align:center; position:relative; display:flex; align-items:center; justify-content:center;
+    transform:translateY(12px) scale(0.98); transition:transform .25s ease;
+  }
+  .brand-modal-overlay.open .brand-modal{transform:translateY(0) scale(1);}
+  .modal-close{
+    position:absolute; top:14px; right:14px; width:34px; height:34px; border-radius:50%;
+    background:transparent; border:1px solid var(--line); color:var(--muted); cursor:pointer;
+    font-size:18px; line-height:1; display:flex; align-items:center; justify-content:center;
+    transition:border-color .2s ease, color .2s ease;
+  }
+  .modal-close:hover{border-color:var(--gold); color:var(--gold);}
+  .modal-mark-solo{width:180px; height:180px; display:flex; align-items:center; justify-content:center;}
+
+  /* ---------- Open / Closed status ---------- */
+  .open-status{
+    position:fixed; top:calc(var(--header-h) + 12px); right:16px; z-index:35;
+    display:inline-flex; align-items:center; gap:9px; padding:9px 12px 9px 14px;
+    background:rgba(24,15,9,0.92); border:1px solid var(--line-strong); backdrop-filter:blur(8px);
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.03em;
+    box-shadow:0 10px 28px rgba(0,0,0,0.4);
+    animation: statusIn 0.5s ease 0.4s both;
+  }
+  @keyframes statusIn{ from{opacity:0; transform:translateY(-8px);} to{opacity:1; transform:translateY(0);} }
+  .open-status .status-dot{width:8px; height:8px; border-radius:50%; flex:none;}
+  .open-status.is-open .status-dot{background:var(--leaf); box-shadow:0 0 8px var(--leaf);}
+  .open-status.is-closed .status-dot{background:var(--chili); box-shadow:0 0 8px var(--chili);}
+  .open-status .status-label{color:var(--cream); text-transform:uppercase; font-weight:500;}
+  .open-status .status-sub{color:var(--muted);}
+  .open-status .status-close{
+    background:none; border:none; color:var(--muted); cursor:pointer; font-size:14px; line-height:1;
+    padding:0 0 0 6px; margin-left:2px;
+  }
+  .open-status .status-close:hover{color:var(--cream);}
+  @media (max-width:480px){
+    .open-status{ right:10px; left:10px; justify-content:center; font-size:10.5px; }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative; overflow:hidden; padding:96px 20px 72px;
+    background:
+      radial-gradient(1100px 600px at 15% -10%, rgba(194,69,42,0.28), transparent 60%),
+      radial-gradient(900px 500px at 90% 10%, rgba(207,154,69,0.16), transparent 55%),
+      var(--ink);
+  }
+  .hero-inner{max-width:1160px; margin:0 auto; position:relative; z-index:2;}
+  .hero h1{ font-size:clamp(46px, 11vw, 128px); line-height:0.92; color:var(--cream); margin:16px 0 20px; }
+  .hero h1 em{ font-style:normal; color:var(--gold); }
+  .hero p.lede{ max-width:560px; font-size:clamp(15px,2.4vw,19px); color:var(--muted); margin-bottom:32px; }
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:48px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:14px 24px; text-decoration:none; font-family:'JetBrains Mono',monospace;
+    font-size:13px; letter-spacing:0.06em; text-transform:uppercase; border:1px solid transparent;
+    transition:all 0.2s ease;
+  }
+  .btn-solid{background:var(--gold); color:var(--ink);}
+  .btn-solid:hover{background:var(--cream);}
+  .btn-line{border-color:var(--line); color:var(--cream);}
+  .btn-line:hover{border-color:var(--gold); color:var(--gold);}
+
+  .hero-strip{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line-strong); border:1px solid var(--line-strong); }
+  .hero-strip div{background:var(--ink); padding:18px 20px;}
+  .hero-strip .k{font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:0.14em; color:var(--gold-dim); text-transform:uppercase; margin-bottom:6px;}
+  .hero-strip .v{font-size:14.5px; color:var(--cream);}
+  @media (max-width:700px){ .hero-strip{grid-template-columns:1fr;} }
+
+  .icon-chili{width:14px; height:14px; display:inline-block; vertical-align:middle; flex:none;}
+  .icon-leaf{width:15px; height:15px; display:inline-block; vertical-align:middle; flex:none;}
+
+  section{padding:80px 0; position:relative; z-index:1;}
+  section[id]{ scroll-margin-top: calc(var(--header-h) + 12px); }
+  @media (max-width:700px){ section{padding:60px 0;} }
+  .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:40px; flex-wrap:wrap; }
+  .section-head h2{font-size:clamp(30px,5vw,52px); color:var(--cream); margin-top:12px;}
+  .section-head p{color:var(--muted); max-width:420px; font-size:14.5px;}
+
+  /* ---------- MUST TRY ---------- */
+  .must-scroll{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:16px; }
+  .must-card{
+    background:var(--surface); border:1px solid var(--line-strong);
+    padding:24px; position:relative; transition:transform 0.25s ease, border-color 0.25s ease;
+  }
+  .must-card:hover{transform:translateY(-4px); border-color:var(--gold-dim);}
+  .must-card::before, .must-card::after{
+    content:""; position:absolute; width:12px; height:12px; pointer-events:none; opacity:0.9;
+  }
+  .must-card::before{top:-1px; left:-1px; border-top:2px solid var(--gold); border-left:2px solid var(--gold);}
+  .must-card::after{bottom:-1px; left:-1px; border-bottom:2px solid var(--gold); border-left:2px solid var(--gold);}
+  .stamp{
+    position:absolute; top:16px; right:16px; width:54px; height:54px; border-radius:50%;
+    border:1.5px solid var(--chili); color:var(--chili); display:flex; align-items:center; justify-content:center;
+    text-align:center; font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:0.05em;
+    text-transform:uppercase; transform:rotate(-14deg); line-height:1.15; padding:4px;
+  }
+  .must-card .cat{font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-dim); margin-bottom:10px;}
+  .must-card h3{font-size:19px; color:var(--cream); margin-bottom:10px; padding-right:46px;}
+  .must-card p{font-size:13px; color:var(--muted); margin-bottom:16px; min-height:56px;}
+  .must-card .price{font-family:'JetBrains Mono',monospace; color:var(--gold); font-size:14.5px;}
+
+  /* ---------- OFFERS ---------- */
+  .offers-viewport{ overflow:hidden; width:100%; -webkit-mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+  .offers-track{
+    display:flex; gap:20px; width:max-content;
+    animation: offersScroll 32s linear infinite;
+  }
+  .offers-viewport:hover .offers-track{animation-play-state:paused;}
+  .offers-track.static{
+    animation:none; flex-wrap:wrap; width:100%;
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(260px,1fr));
+  }
+  @keyframes offersScroll{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+  @media (prefers-reduced-motion: reduce){
+    .offers-track{animation:none;}
+  }
+  .offer-card{
+    position:relative; background:var(--surface); border:1px solid var(--line-strong);
+    transition:transform .25s ease, border-color .25s ease; flex:0 0 280px; width:280px;
+  }
+  .offers-track.static .offer-card{flex:none; width:auto;}
+  .offer-card:hover{transform:translateY(-4px); border-color:var(--gold-dim);}
+  .offer-card::after{
+    content:""; position:absolute; bottom:-1px; right:-1px; width:12px; height:12px; pointer-events:none;
+    border-bottom:2px solid var(--gold); border-right:2px solid var(--gold); z-index:2;
+  }
+  .offer-media{ width:100%; position:relative; overflow:hidden; }
+  .offer-media.placeholder{ aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; }
+  .offer-media.has-image img{width:100%; height:auto; display:block;}
+  .offer-ph-label{
+    font-family:'Fraunces',serif; font-weight:600; font-size:20px; color:rgba(24,15,9,0.85);
+    text-align:center; padding:0 20px; line-height:1.3;
+  }
+  .offer-body{padding:18px 20px 20px;}
+  .offer-body h3{font-size:17px; color:var(--cream); margin-bottom:6px;}
+  .offer-body p{font-size:13px; color:var(--muted); line-height:1.5;}
+  .offer-remove{
+    position:absolute; top:10px; right:10px; width:28px; height:28px; border-radius:50%;
+    background:rgba(24,15,9,0.85); border:1px solid var(--line); color:var(--cream); cursor:pointer;
+    font-size:16px; line-height:1; display:flex; align-items:center; justify-content:center; z-index:2;
+  }
+  .offer-remove:hover{border-color:var(--chili); color:var(--chili);}
+
+  .offers-manage-toggle{
+    display:none;
+    margin-top:28px; background:transparent; border:1px dashed var(--line); color:var(--muted);
+    font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.05em; text-transform:uppercase;
+    padding:12px 18px; cursor:pointer; transition:.2s ease;
+  }
+  .offers-manage-toggle.visible{display:inline-block;}
+  .offers-manage-toggle:hover{color:var(--gold); border-color:var(--gold-dim);}
+
+  .offers-manage{
+    margin-top:24px; background:var(--surface-2); border:1px solid var(--line); padding:28px;
+  }
+  .offers-manage h4{font-size:16px; color:var(--cream); margin-bottom:10px;}
+  .manage-note{font-size:12.5px; color:var(--muted); line-height:1.6; margin-bottom:18px;}
+  .manage-note code{background:var(--surface-3); padding:2px 6px; font-family:'JetBrains Mono',monospace; font-size:11.5px;}
+  .manage-row{margin-bottom:16px;}
+  .manage-row label{display:block; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.05em; text-transform:uppercase; color:var(--gold-dim); margin-bottom:8px;}
+  .manage-row label span{text-transform:none; letter-spacing:0; color:var(--muted); font-family:'Work Sans',sans-serif; font-size:11.5px;}
+  .manage-row input[type="text"], .manage-row input[type="url"]{
+    width:100%; background:var(--surface); border:1px solid var(--line); color:var(--cream);
+    padding:11px 14px; font-family:'Work Sans',sans-serif; font-size:14px;
+  }
+  .manage-row input:focus{border-color:var(--gold);}
+  .manage-row input[type="file"]{
+    width:100%; color:var(--muted); font-size:13px; font-family:'Work Sans',sans-serif;
+  }
+  .manage-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;}
+  .code-output{margin-top:20px; border-top:1px solid var(--line); padding-top:20px;}
+  .code-output textarea{
+    width:100%; min-height:140px; background:var(--ink); border:1px solid var(--line); color:var(--gold);
+    font-family:'JetBrains Mono',monospace; font-size:12px; padding:14px; resize:vertical; margin-bottom:12px;
+  }
+  .manage-msg{font-size:12.5px; color:var(--leaf); margin-top:10px;}
+  .story{background:var(--surface); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .story-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:center;}
+  @media (max-width:860px){.story-grid{grid-template-columns:1fr; gap:36px;}}
+  .story h2{font-size:clamp(28px,4.5vw,44px); margin:14px 0 20px; color:var(--cream);}
+  .story p{color:var(--muted); font-size:15.5px; margin-bottom:16px; max-width:520px;}
+  .legend{ border:1px solid var(--line); background:var(--surface-2); padding:26px; }
+  .legend h4{font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:16px;}
+  .legend-row{display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:13.5px; color:var(--muted);}
+  .legend-row:last-child{border-bottom:none;}
+  .heat-dots{display:inline-flex; gap:3px;}
+  .diet-dot{width:11px; height:11px; border:1.5px solid var(--leaf); flex:none; position:relative; display:inline-block;}
+  .diet-dot::after{content:"";position:absolute; inset:2px; background:var(--leaf); border-radius:50%;}
+  .diet-dot.nonveg{border-color:var(--chili);}
+  .diet-dot.nonveg::after{background:var(--chili); border-radius:0; clip-path:polygon(50% 0,100% 100%,0 100%);}
+
+  /* ---------- MENU (tap-a-category layout) ---------- */
+  .menu-toolbar{
+    display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    margin-bottom:28px; padding-bottom:24px; border-bottom:1px solid var(--line);
+  }
+  .search-wrap{position:relative; flex:1; min-width:200px; max-width:340px;}
+  #search{
+    width:100%; background:var(--surface); border:1px solid var(--line); color:var(--cream);
+    padding:11px 14px 11px 36px; font-family:'Work Sans',sans-serif; font-size:14px;
+  }
+  #search:focus{border-color:var(--gold);}
+  .search-wrap svg{position:absolute; left:12px; top:50%; transform:translateY(-50%); width:14px; height:14px; opacity:0.5; pointer-events:none;}
+  .diet-toggle{display:flex; border:1px solid var(--line); flex:none;}
+  .diet-toggle button{
+    background:transparent; border:none; color:var(--muted); font-family:'JetBrains Mono',monospace;
+    font-size:12px; text-transform:uppercase; padding:11px 16px; cursor:pointer; transition:.15s;
+  }
+  .diet-toggle button.active{background:var(--surface-3); color:var(--cream);}
+  .diet-toggle button:hover{color:var(--cream);}
+
+  /* Category tab bar — tap a name to load that section below */
+  .menu-tabs{
+    display:flex; flex-wrap:wrap; gap:8px; margin-bottom:36px;
+  }
+  .menu-tabs button{
+    font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.03em; text-transform:uppercase;
+    padding:10px 16px; border:1px solid var(--line); border-radius:999px; background:transparent;
+    color:var(--muted); cursor:pointer; transition:.15s ease; white-space:nowrap;
+  }
+  .menu-tabs button:hover{color:var(--cream); border-color:var(--gold-dim);}
+  .menu-tabs button.active{background:var(--gold); border-color:var(--gold); color:var(--ink);}
+
+  .menu-content{min-width:0;}
+  .menu-category{display:none;}
+  .menu-category.active{display:block;}
+  .menu-category .cat-head{
+    display:flex; align-items:baseline; gap:10px; margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--line);
+  }
+  .menu-category h3{font-size:clamp(22px,3.4vw,28px); color:var(--cream);}
+  .menu-category .count{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--gold-dim);}
+
+  .dish-list{ display:flex; flex-direction:column; gap:0; }
+  .dish-row{ display:flex; gap:18px; padding:22px 0; border-bottom:1px solid var(--line); align-items:flex-start; }
+  .dish-row:last-child{border-bottom:none;}
+  .dish-row.hidden{display:none;}
+  .dish-row.search-hit{ animation: dishHit 1.1s ease; border-radius:6px; }
+  @keyframes dishHit{ 0%{background:rgba(207,154,69,0.22);} 100%{background:transparent;} }
+  .dish-thumb{
+    flex:none; width:72px; height:72px; border-radius:8px; border:1px solid var(--line);
+    background:linear-gradient(155deg, var(--surface-2), var(--surface-3));
+    display:flex; align-items:center; justify-content:center; overflow:hidden;
+  }
+  .dish-thumb svg{width:32px; height:32px;}
+  .dish-thumb img{width:100%; height:100%; object-fit:cover; display:block;}
+  .dish-body{flex:1; min-width:0;}
+  .dish-row .row-top{display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:5px;}
+  .dish-row .name{display:flex; align-items:center; gap:9px; font-family:'Fraunces',serif; font-weight:600; font-size:16.5px; color:var(--cream);}
+  .dish-row .price{font-family:'JetBrains Mono',monospace; color:var(--gold); font-size:14.5px; white-space:nowrap; flex:none;}
+  .dish-row .desc{font-size:13.5px; color:var(--muted); line-height:1.55; margin-bottom:10px;}
+  .dish-row .meta{display:flex; align-items:center; gap:14px; flex-wrap:wrap;}
+  .must-flag{
+    font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--chili); border:1px solid var(--chili); padding:3px 8px;
+  }
+  .empty-state{padding:48px 0; text-align:center; color:var(--muted);}
+  .dish-edit-btn, .dish-remove-btn{
+    font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase;
+    border:1px solid var(--line); background:transparent; color:var(--muted); padding:4px 10px; cursor:pointer;
+    transition:.15s ease; margin-left:auto;
+  }
+  .dish-edit-btn:hover{color:var(--gold); border-color:var(--gold-dim);}
+  .dish-remove-btn{margin-left:6px;}
+  .dish-remove-btn:hover{color:var(--chili); border-color:var(--chili);}
+
+  @media (max-width:600px){
+    .dish-thumb{width:56px; height:56px;}
+    .dish-thumb svg{width:26px; height:26px;}
+    .dish-row{gap:14px;}
+  }
+
+  /* ---------- VISIT ---------- */
+  .visit{background:var(--surface);}
+  .visit-grid{display:grid; grid-template-columns:1.2fr 1fr; gap:1px; background:var(--line-strong); border:1px solid var(--line-strong); margin-top:40px;}
+  @media (max-width:860px){.visit-grid{grid-template-columns:1fr;}}
+  .visit-panel{background:var(--surface); padding:32px; position:relative;}
+  .visit-panel::before{
+    content:""; position:absolute; top:-1px; right:-1px; width:14px; height:14px; pointer-events:none;
+    border-top:2px solid var(--gold); border-right:2px solid var(--gold);
+  }
+  @media (max-width:500px){ .visit-panel{padding:24px;} }
+  .visit-panel h3{font-size:19px; color:var(--cream); margin-bottom:18px;}
+  .hours-row{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:13.5px;}
+  .hours-row:last-child{border-bottom:none;}
+  .hours-row .d{color:var(--muted);}
+  .hours-row .t{font-family:'JetBrains Mono',monospace; color:var(--cream);}
+  .hours-edit-row{
+    display:flex; align-items:center; gap:10px; padding:10px 0; border-bottom:1px solid var(--line); flex-wrap:wrap;
+  }
+  .hours-edit-row:last-child{border-bottom:none;}
+  .hours-day-label{
+    width:92px; flex:none; font-family:'JetBrains Mono',monospace; font-size:11.5px;
+    letter-spacing:0.04em; text-transform:uppercase; color:var(--gold-dim);
+  }
+  .hours-edit-row select{
+    background:var(--surface); border:1px solid var(--line); color:var(--cream);
+    padding:8px 10px; font-family:'Work Sans',sans-serif; font-size:13px;
+  }
+  .hours-edit-row .hours-to{color:var(--muted); font-size:12px;}
+  .hours-closed-label{
+    display:flex; align-items:center; gap:6px; font-size:12.5px; color:var(--muted);
+    text-transform:none; font-family:'Work Sans',sans-serif; margin-left:auto;
+  }
+  .hours-closed-label input{width:auto;}
+  .badge-note{font-size:11.5px; color:var(--gold-dim); margin-top:14px; font-family:'JetBrains Mono',monospace;}
+  .delivery-row{display:flex; justify-content:space-between; padding:9px 0; font-size:13.5px; border-bottom:1px solid var(--line);}
+  .delivery-row:last-child{border:none;}
+  .delivery-apps{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;}
+  .delivery-app-pill{
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.04em; text-transform:uppercase;
+    padding:7px 12px; border:1px solid var(--line-strong); color:var(--cream);
+  }
+  .allergen-grid{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+  .allergen-pill{ font-family:'JetBrains Mono',monospace; font-size:10.5px; padding:6px 10px; border:1px solid var(--line); color:var(--muted); }
+  .contact-block{margin-top:24px; padding-top:24px; border-top:1px solid var(--line);}
+  .contact-block a{display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--cream); font-size:14px; margin-bottom:14px; transition:color .2s ease;}
+  .contact-block a:hover{color:var(--gold);}
+  .icon-badge{
+    flex:none; width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    border:1px solid var(--line-strong); transition:border-color .2s ease, transform .2s ease;
+  }
+  .contact-block a:hover .icon-badge{transform:scale(1.06);}
+  .icon-badge.call{color:var(--gold); border-color:var(--gold-dim);}
+  .icon-badge.whatsapp{color:var(--leaf); border-color:var(--leaf);}
+  .icon-badge.instagram{color:var(--chili); border-color:var(--chili);}
+  .map-embed{
+    width:100%; aspect-ratio:16/10; border:1px solid var(--line); overflow:hidden; margin-bottom:14px;
+    filter:grayscale(0.3) contrast(1.05);
+  }
+  .map-embed iframe{width:100%; height:100%; border:0; display:block;}
+  .map-btn-row{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px;}
+  .map-btn{
+    display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--cream);
+    border:1px solid var(--line); padding:9px 14px; font-family:'JetBrains Mono',monospace; font-size:12px;
+    letter-spacing:0.04em; text-transform:uppercase; transition:border-color .2s ease, color .2s ease;
+  }
+  .map-btn:hover{border-color:var(--gold); color:var(--gold);}
+  .cater-cta{ background:var(--chili); padding:32px; margin-top:1px; }
+  .cater-cta h3{color:var(--cream); font-size:21px; margin-bottom:10px;}
+  .cater-cta p{color:rgba(244,233,213,0.85); font-size:13.5px; margin-bottom:18px; max-width:360px;}
+
+  footer{ padding:44px 20px 28px; border-top:1px solid var(--line); text-align:center; }
+  footer .brand{
+    display:inline-flex; align-items:center; gap:10px; justify-content:center; margin-bottom:14px;
+    font-family:'Fraunces', serif; font-weight:600; font-size:19px; letter-spacing:0.02em; text-decoration:none; color:var(--cream);
+  }
+  footer .brand .mark{width:32px; height:32px; flex:none;}
+  footer p{color:var(--muted); font-size:12.5px;}
+  .credit{margin-top:18px;}
+  .credit-badge{
+    display:inline-flex; align-items:center; gap:8px; text-decoration:none;
+    padding:9px 16px 9px 14px; border:1px solid var(--gold-dim);
+    background:linear-gradient(135deg, rgba(207,154,69,0.1), rgba(194,69,42,0.06));
+    transition:border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+  }
+  .credit-badge:hover{
+    border-color:var(--gold); transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(207,154,69,0.18);
+  }
+  .credit-badge .credit-dot{width:6px; height:6px; border-radius:50%; background:var(--chili); flex:none;}
+  .credit-badge .credit-label{font-family:'JetBrains Mono',monospace; font-size:9.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted);}
+  .credit-badge .credit-name{
+    font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.14em; font-weight:500;
+    background:linear-gradient(90deg, var(--gold), #e8c88a, var(--gold));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* Deterrent: discourage casual text-drag/selection of body copy (not real protection, see note) */
+  .no-select{ -webkit-user-select:none; user-select:none; }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<header id="siteHeader">
+  <nav class="nav">
+    <div class="brand-group">
+      <button class="brand-icon" id="brandIconBtn" type="button" aria-haspopup="dialog" aria-controls="brandModalOverlay" aria-label="About Andhra Deluxe">
+        <svg viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="19" stroke="#cf9a45" stroke-width="1.2"/>
+          <path d="M20 9c3 4 6 7 6 12a6 6 0 11-12 0c0-5 3-8 6-12z" fill="#c2452a"/>
+          <path d="M13 26c2-3 3-5 7-5" stroke="#7f9a4c" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <a href="#top" class="brand-text">
+        <span class="brand-name">Andhra Deluxe</span>
+        <span class="brand-tag">Telugu Kitchen &amp; Bar — Nottingham</span>
+      </a>
+    </div>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#musttry">Must Try</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li class="nav-actions">
+        <a href="tel:+447480191331" class="nav-action-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .8 3a2 2 0 01-.4 2.1L8.1 10a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c1 .4 2 .7 3 .8a2 2 0 011.7 2z"/></svg>
+          Call us
+        </a>
+        <a href="https://wa.me/447480191331" target="_blank" rel="noopener" class="nav-action-btn nav-action-whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          WhatsApp us
+        </a>
+      </li>
+    </ul>
+    <a class="nav-cta" href="https://wa.me/447480191331" target="_blank" rel="noopener">Order on WhatsApp</a>
+    <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="open-status" id="openStatus" aria-live="polite"></div>
+
+<div class="brand-modal-overlay" id="brandModalOverlay" aria-hidden="true">
+  <div class="brand-modal" id="brandModal" role="dialog" aria-modal="true" aria-label="Andhra Deluxe logo">
+    <button class="modal-close" id="brandModalClose" type="button" aria-label="Close">&times;</button>
+    <div class="modal-mark modal-mark-solo">
+      <svg viewBox="0 0 40 40" fill="none" width="180" height="180">
+        <circle cx="20" cy="20" r="19" stroke="#cf9a45" stroke-width="1.2"/>
+        <path d="M20 9c3 4 6 7 6 12a6 6 0 11-12 0c0-5 3-8 6-12z" fill="#c2452a"/>
+        <path d="M13 26c2-3 3-5 7-5" stroke="#7f9a4c" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding-top:0;">
+    <div class="hero-inner">
+      <div class="eyebrow">Telugu Kitchen &amp; Bar — Nottingham</div>
+      <h1>ANDHRA<br><em>DELUXE</em></h1>
+      <p class="lede">Gongura tang, tandoor smoke and Guntur heat — cooked the way home kitchens across Andhra do it, plated on Avenue D.</p>
+      <div class="hero-ctas">
+        <a href="#menu" class="btn btn-solid">See the full menu</a>
+        <a href="#visit" class="btn btn-line">Order or ask a question</a>
+      </div>
+      <div class="hero-strip">
+        <div>
+          <div class="k">Kitchen open</div>
+          <div class="v">Mon–Thu &amp; Sun, 12pm–11pm</div>
+        </div>
+        <div>
+          <div class="k">Closed</div>
+          <div class="v">Every Tuesday</div>
+        </div>
+        <div>
+          <div class="k">Find us</div>
+          <div class="v">Unit 16 Avenue D, Nottingham NG1 1DX</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUST TRY -->
+  <section id="musttry">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Chef's stamp</div>
+          <h2>What the kitchen<br>sends out first</h2>
+        </div>
+        <p>Every dish on the menu marked "Must Try" back home — pulled together here in one pass before you dig into the full list.</p>
+      </div>
+      <div class="must-scroll reveal" id="mustScroll"></div>
+    </div>
+  </section>
+
+  <!-- OFFERS -->
+  <section id="offers">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Offers &amp; Announcements</div>
+          <h2>What's on<br>right now</h2>
+        </div>
+        <p>Seasonal offers, festival specials and event posters — swap these for your own any time.</p>
+      </div>
+      <div class="offers-viewport reveal">
+        <div class="offers-track" id="offersGrid"></div>
+      </div>
+      <button class="offers-manage-toggle" id="offersManageToggle" type="button">+ Manage offers</button>
+
+      <div class="offers-manage reveal" id="offersManage" hidden>
+        <h4>Add a poster</h4>
+        <p class="manage-note">Two ways to add an image: paste a link to a photo you've already hosted somewhere (this is what visitors will actually see once the file is saved and re-uploaded to your host), or upload a photo from this device just to preview the layout — that preview only shows on your screen and resets if you reload the page.</p>
+
+        <div class="manage-row">
+          <label>Image URL <span>— recommended, this is what goes live</span></label>
+          <input type="url" id="offerImgUrl" placeholder="https://example.com/your-poster.jpg">
+        </div>
+        <div class="manage-row">
+          <label>Or preview a photo from your device <span>— preview only</span></label>
+          <input type="file" id="offerFile" accept="image/*">
+        </div>
+        <div class="manage-row">
+          <label>Poster title</label>
+          <input type="text" id="offerTitle" placeholder="e.g. Weekend Family Feast">
+        </div>
+        <div class="manage-row">
+          <label>Detail line <span>(optional)</span></label>
+          <input type="text" id="offerDetail" placeholder="e.g. 20% off dine-in, Friday to Sunday">
+        </div>
+        <div class="manage-actions">
+          <button id="addOfferBtn" class="btn btn-solid" type="button">Add poster</button>
+          <button id="getCodeBtn" class="btn btn-line" type="button">Get code to make it permanent</button>
+        </div>
+        <div class="manage-msg" id="manageMsg" hidden></div>
+
+        <div class="code-output" id="offerCodeOutput" hidden>
+          <p class="manage-note">Copy this. In the website file, search for <code>const OFFERS = [</code> near the bottom of the code and replace that whole block with what's below, then save the file and re-upload it to your host.</p>
+          <textarea id="offerCodeText" readonly></textarea>
+          <button id="copyCodeBtn" class="btn btn-line" type="button">Copy to clipboard</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="reveal">
+        <div class="eyebrow">Our Kitchen &amp; Bar</div>
+        <h2>Heat is a spice here, not a warning label</h2>
+        <p>Andhra food runs hotter and tangier than most South Indian cooking you'll have met before — chillies, tamarind and gongura (the tart roselle leaf) do a lot of the talking. We cook to that heritage rather than soften it, from the tandoor-charred meats to the Guntur-style curries built low and slow.</p>
+        <p>Gongura shows up across the menu — it's the sharp, iron-rich leaf behind our paneer, mutton and prawn specialities, and it's the one flavour regulars ask for by name. Look for the leaf mark below to find it.</p>
+        <p>Every dish carries a heat rating instead of a warning, so you can chase the fire or steer clear of it — your call, not ours.</p>
+      </div>
+      <div class="legend reveal">
+        <h4>How to read the menu</h4>
+        <div class="legend-row"><span>Mild</span><span class="heat-dots" id="legendMild"></span></div>
+        <div class="legend-row"><span>Warm</span><span class="heat-dots" id="legendWarm"></span></div>
+        <div class="legend-row"><span>Spiced</span><span class="heat-dots" id="legendSpiced"></span></div>
+        <div class="legend-row"><span>Fiery</span><span class="heat-dots" id="legendFiery"></span></div>
+        <div class="legend-row"><span>Gongura speciality</span><span id="legendLeaf"></span></div>
+        <div class="legend-row">
+          <span>Vegetarian / Non-veg</span>
+          <span style="display:flex; gap:8px;"><span class="diet-dot"></span><span class="diet-dot nonveg"></span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">The Full Menu</div>
+          <h2>Everything we cook,<br>all in one place</h2>
+        </div>
+        <p>Jump to a course, search for a dish, or switch between veg and non-veg. Prices in GBP.</p>
+      </div>
+
+      <div class="menu-toolbar reveal">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="text" id="search" placeholder="Search dishes…" aria-label="Search dishes">
+        </div>
+        <div class="diet-toggle" id="dietToggle">
+          <button class="active" data-diet="all">All</button>
+          <button data-diet="veg">Veg</button>
+          <button data-diet="nonveg">Non-Veg</button>
+        </div>
+      </div>
+
+      <div class="menu-tabs reveal" id="menuTabs" aria-label="Menu categories"></div>
+      <div class="menu-content reveal" id="menuContent"></div>
+
+      <button class="offers-manage-toggle" id="menuManageToggle" type="button">+ Manage menu</button>
+
+      <div class="offers-manage reveal" id="menuManage" hidden>
+        <h4 id="dishFormHeading">Add a dish</h4>
+        <p class="manage-note">Fill this in and press "Add dish" to drop a new item straight into the menu below. To change an existing dish, press "Edit" on it in the list above — this form will fill in with its details. Tick "Show in today's Must Try" to also feature it in the Must Try strip near the top of the page.</p>
+
+        <div class="manage-row">
+          <label>Category</label>
+          <select id="dishCategory"></select>
+        </div>
+        <div class="manage-row">
+          <label>Dish name</label>
+          <input type="text" id="dishName" placeholder="e.g. Gongura Paneer Vepudu">
+        </div>
+        <div class="manage-row">
+          <label>Price <span>(e.g. £8.49, or £8.49 / £9.99 for two sizes)</span></label>
+          <input type="text" id="dishPrice" placeholder="£8.49">
+        </div>
+        <div class="manage-row">
+          <label>Description</label>
+          <input type="text" id="dishDesc" placeholder="Short line describing the dish">
+        </div>
+        <div class="manage-row">
+          <label>Diet</label>
+          <select id="dishDiet">
+            <option value="veg">Vegetarian</option>
+            <option value="nonveg">Non-Vegetarian</option>
+          </select>
+        </div>
+        <div class="manage-row">
+          <label>Heat level</label>
+          <select id="dishHeat">
+            <option value="0">Mild (0)</option>
+            <option value="1">Warm (1)</option>
+            <option value="2">Spiced (2)</option>
+            <option value="3">Fiery (3)</option>
+          </select>
+        </div>
+        <div class="manage-row">
+          <label style="display:flex; align-items:center; gap:8px; text-transform:none; font-family:'Work Sans',sans-serif; font-size:14px; color:var(--cream);">
+            <input type="checkbox" id="dishLeaf" style="width:auto;"> Gongura speciality
+          </label>
+        </div>
+        <div class="manage-row">
+          <label style="display:flex; align-items:center; gap:8px; text-transform:none; font-family:'Work Sans',sans-serif; font-size:14px; color:var(--cream);">
+            <input type="checkbox" id="dishMust" style="width:auto;"> Show in today's Must Try
+          </label>
+        </div>
+
+        <div class="manage-actions">
+          <button id="dishSubmitBtn" class="btn btn-solid" type="button">Add dish</button>
+          <button id="dishCancelBtn" class="btn btn-line" type="button" hidden>Cancel edit</button>
+          <button id="getMenuCodeBtn" class="btn btn-line" type="button">Get code to make it permanent</button>
+        </div>
+        <div class="manage-msg" id="menuManageMsg" hidden></div>
+
+        <div class="code-output" id="menuCodeOutput" hidden>
+          <p class="manage-note">Copy this. In the website file, search for <code>const DISHES = [</code> near the bottom of the code and replace that whole block with what's below, then save the file and re-upload it to your host.</p>
+          <textarea id="menuCodeText" readonly></textarea>
+          <button id="copyMenuCodeBtn" class="btn btn-line" type="button">Copy to clipboard</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Visit &amp; Contact Us</div>
+          <h2>Hours, delivery<br>and how to reach us</h2>
+        </div>
+      </div>
+
+      <div class="visit-grid reveal">
+        <div class="visit-panel">
+          <h3>Opening hours</h3>
+          <div id="hoursList"></div>
+          <div class="badge-note">Bank holidays: open as usual</div>
+          <button class="offers-manage-toggle" id="hoursManageToggle" type="button">+ Manage hours</button>
+
+          <div class="offers-manage" id="hoursManage" hidden>
+            <h4>Edit opening hours</h4>
+            <p class="manage-note">Set each day's hours below, or tick "Closed" for a day off. This updates the hours shown above and the Open/Closed floating badge immediately as a preview.</p>
+            <div id="hoursEditRows"></div>
+            <div class="manage-actions">
+              <button id="hoursSaveBtn" class="btn btn-solid" type="button">Save hours</button>
+              <button id="getHoursCodeBtn" class="btn btn-line" type="button">Get code to make it permanent</button>
+            </div>
+            <div class="manage-msg" id="hoursManageMsg" hidden></div>
+            <div class="code-output" id="hoursCodeOutput" hidden>
+              <p class="manage-note">Copy this. In the website file, search for <code>const OPEN_SCHEDULE = {</code> and replace that whole block with what's below. For the "Open now / Closed now" badge and this hours list, that's all you need — save and re-upload. If you also want Google's own listing to match exactly, update the matching times inside the <code>openingHoursSpecification</code> block near the top of the file too.</p>
+              <textarea id="hoursCodeText" readonly></textarea>
+              <button id="copyHoursCodeBtn" class="btn btn-line" type="button">Copy to clipboard</button>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <h3>Delivery</h3>
+            <p style="color:var(--muted); font-size:13.5px; line-height:1.6; margin-bottom:14px;">We deliver ourselves, direct to your door — order straight through us on WhatsApp or by phone. We're also on Uber Eats, Just Eat and Deliveroo if you'd rather order there.</p>
+            <div class="delivery-row"><span>1–3 miles</span><span class="mono">£2.00</span></div>
+            <div class="delivery-row"><span>3–5 miles</span><span class="mono">£2.50</span></div>
+            <div class="delivery-row"><span>5+ miles</span><span class="mono">£3.50</span></div>
+            <div class="delivery-row"><span>Orders over £20, within 2 miles</span><span class="mono">Free</span></div>
+            <div class="delivery-apps">
+              <span class="delivery-app-pill">Uber Eats</span>
+              <span class="delivery-app-pill">Just Eat</span>
+              <span class="delivery-app-pill">Deliveroo</span>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <h3>The 14 allergens</h3>
+            <div class="allergen-grid">
+              <span class="allergen-pill">Peanuts</span>
+              <span class="allergen-pill">Nuts</span>
+              <span class="allergen-pill">Crustaceans</span>
+              <span class="allergen-pill">Molluscs</span>
+              <span class="allergen-pill">Fish</span>
+              <span class="allergen-pill">Eggs</span>
+              <span class="allergen-pill">Milk</span>
+              <span class="allergen-pill">Cereals / Gluten</span>
+              <span class="allergen-pill">Soya</span>
+              <span class="allergen-pill">Celery</span>
+              <span class="allergen-pill">Mustard</span>
+              <span class="allergen-pill">Sesame</span>
+              <span class="allergen-pill">Lupin</span>
+              <span class="allergen-pill">Sulphur Dioxide</span>
+            </div>
+            <div class="badge-note">Ask our team about any dish and allergen before ordering.</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="visit-panel">
+            <h3>Find us</h3>
+
+            <div class="contact-block" style="margin-top:0; padding-top:0; border-top:none;">
+              <a href="tel:+447480191331">
+                <span class="icon-badge call"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .8 3a2 2 0 01-.4 2.1L8.1 10a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c1 .4 2 .7 3 .8a2 2 0 011.7 2z"/></svg></span>
+                Contact: +44 748 019 1331
+              </a>
+              <a href="https://wa.me/447480191331" target="_blank" rel="noopener">
+                <span class="icon-badge whatsapp"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span>
+                Message us on WhatsApp
+              </a>
+              <a href="https://www.instagram.com/andhradeluxe?igsh=ZXh3OW5ieHVrZWRp" target="_blank" rel="noopener">
+                <span class="icon-badge instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>
+                Follow us on Instagram
+              </a>
+            </div>
+
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps?q=Andhra+Deluxe+Unit+16+Avenue+D+Nottingham+NG1+1DX&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing Andhra Deluxe, Unit 16 Avenue D, Nottingham"></iframe>
+            </div>
+
+            <div class="map-btn-row">
+              <a href="https://www.google.com/maps/search/?api=1&query=Andhra+Deluxe+Unit+16+Avenue+D+Nottingham+NG1+1DX" target="_blank" rel="noopener" class="map-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Google Maps
+              </a>
+              <a href="https://maps.apple.com/?address=Unit%2016%20Avenue%20D,%20Nottingham,%20NG1%201DX&q=Andhra%20Deluxe" target="_blank" rel="noopener" class="map-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Apple Maps
+              </a>
+            </div>
+
+            <p style="color:var(--muted); font-size:14.5px; margin-top:16px;">Unit 16 Avenue D<br>Nottingham, NG1 1DX</p>
+          </div>
+          <div class="cater-cta">
+            <h3>Catering for every occasion</h3>
+            <p>Everyday orders, social gatherings, corporate lunches and weddings — we cook Andhra Deluxe's menu for groups of any size.</p>
+            <a href="https://wa.me/447480191331" target="_blank" rel="noopener" class="btn" style="background:var(--ink); color:var(--cream);">Enquire on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer>
+  <a href="#top" class="brand">
+    <svg class="mark" viewBox="0 0 40 40" fill="none">
+      <circle cx="20" cy="20" r="19" stroke="#cf9a45" stroke-width="1.2"/>
+      <path d="M20 9c3 4 6 7 6 12a6 6 0 11-12 0c0-5 3-8 6-12z" fill="#c2452a"/>
+      <path d="M13 26c2-3 3-5 7-5" stroke="#7f9a4c" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+    Andhra Deluxe
+  </a>
+  <p>Unit 16 Avenue D, Nottingham, NG1 1DX · Closed Tuesdays · Catering for all occasions</p>
+  <p class="credit">
+    <a href="https://metaisolutions.com" target="_blank" rel="noopener" class="credit-badge">
+      <span class="credit-dot"></span>
+      <span class="credit-label">Built by</span>
+      <span class="credit-name">MET AI SOLUTIONS</span>
+    </a>
+  </p>
+</footer>
+
+<script>
+// ================= Menu data =================
+const CATS = [
+  {id:'veg-starters', label:'Veg Starters'},
+  {id:'nonveg-starters', label:'Non-Veg Starters'},
+  {id:'veg-tandoori', label:'Veg Tandoori'},
+  {id:'nonveg-tandoori', label:'Non-Veg Tandoori'},
+  {id:'nonveg-curries', label:'Non-Veg Curries'},
+  {id:'veg-curries', label:'Veg Curries'},
+  {id:'veg-biryani', label:'Veg Biryani & Pulao'},
+  {id:'nonveg-biryani', label:'Non-Veg Biryani & Pulao'},
+  {id:'wok', label:'Wok & Fried Rice'},
+  {id:'rice', label:'Rice & Sides'},
+  {id:'breads', label:'Breads'},
+  {id:'desserts', label:'Desserts'},
+  {id:'beverages', label:'Beverages'},
+];
+
+const DISHES = [
+  {cat:'veg-starters', veg:true, name:'French Fries', price:'£2.99', heat:0, leaf:false, must:false, desc:'Crispy golden fries, perfectly seasoned and fried to a light, crunchy finish.'},
+  {cat:'veg-starters', veg:true, name:'Papodam', price:'£2.49', heat:0, leaf:false, must:false, desc:'Thin, crisp lentil wafers, lightly spiced and perfectly crunchy.'},
+  {cat:'veg-starters', veg:true, name:'Mokkajona Vada', price:'£6.99', heat:1, leaf:false, must:false, desc:'Crispy outside, soft inside, with a spicy-sweet flavour from sweetcorn.'},
+  {cat:'veg-starters', veg:true, name:'Puttagodugulu Miriyalu Vepudu', price:'£7.99', heat:2, leaf:false, must:false, desc:'Slices of mushroom tossed with pepper, onion and chef special spices.'},
+  {cat:'veg-starters', veg:true, name:'Pandumirchi Paneer Pakoda', price:'£8.49', heat:2, leaf:false, must:false, desc:'Paneer coated with gram flour and tossed in dry red chillies.'},
+  {cat:'veg-starters', veg:true, name:'Kadak Gobi 65', price:'£8.49', heat:2, leaf:false, must:true, desc:'Cauliflower cooked with chef special cream and spices.'},
+  {cat:'veg-starters', veg:true, name:'Chatpat Chilly Mushroom', price:'£7.99', heat:2, leaf:false, must:false, desc:'Crispy fried mushrooms in a savoury, spicy Indo-Chinese sauce.'},
+  {cat:'veg-starters', veg:true, name:'Salt & Pepper Kaju Broccoli', price:'£8.49', heat:1, leaf:false, must:false, desc:'Asian-flavoured spicy cashew broccoli, deep fried and stir fried.'},
+  {cat:'veg-starters', veg:true, name:'Patnam Paneer Sticks', price:'£8.49', heat:2, leaf:false, must:false, desc:'Paneer cooked with red chilli, bursting with rich flavour.'},
+  {cat:'veg-starters', veg:true, name:'Crispy Peri Peri Gobi', price:'£8.49', heat:3, leaf:false, must:false, desc:'Asian-style cauliflower with an extra pinch of peri peri.'},
+  {cat:'veg-starters', veg:true, name:'Hyderabadi Chesse Fried Broccoli', price:'£8.99', heat:1, leaf:false, must:false, desc:'Minced broccoli with cheese and Hyderabadi spices, breaded and fried, served with mayo.'},
+  {cat:'veg-starters', veg:true, name:'Gongura Paneer Vepudu', price:'£9.49', heat:2, leaf:true, must:true, desc:'Battered fried paneer tossed in tangy gongura with chef special ingredients.'},
+  {cat:'veg-starters', veg:true, name:'Aloo Bonda Blast', price:'£7.49', heat:1, leaf:false, must:false, desc:'Spiced mashed potato ball, gram-flour coated and deep fried, served with mint chutney.'},
+
+  {cat:'nonveg-starters', veg:false, name:'Guddu Ghee Roast', price:'£6.99', heat:1, leaf:false, must:false, desc:'Pan fried boiled eggs with secret spices.'},
+  {cat:'nonveg-starters', veg:false, name:'Masala Egg Bonda', price:'£6.49', heat:1, leaf:false, must:false, desc:'Boiled eggs battered in gram flour, deep fried, topped with onion and tomato.'},
+  {cat:'nonveg-starters', veg:false, name:'Chicken Antu Iguru', price:'£8.99', heat:2, leaf:false, must:true, desc:'Chicken with bone, deep cooked in chef special ingredients.'},
+  {cat:'nonveg-starters', veg:false, name:'Jeddipappu Kodi Pakoda', price:'£8.49', heat:2, leaf:false, must:false, desc:'Chicken marinated in flour and spices with cashews, deep fried and topped with curry leaves.'},
+  {cat:'nonveg-starters', veg:false, name:'Karminagar Kodi Wings', price:'£7.99', heat:3, leaf:false, must:false, desc:'Crispy fried chicken wings tossed with special spices and peri peri powder.'},
+  {cat:'nonveg-starters', veg:false, name:'South Singaria Lollipop', price:'£7.99', heat:2, leaf:false, must:false, desc:'Chicken lollipop marinated in heritage-style spices, deep fried for extra crunch.'},
+  {cat:'nonveg-starters', veg:false, name:'Kothimeera Kodi Vepudu', price:'£8.49', heat:1, leaf:false, must:true, desc:'Chicken fried with fresh coriander and added spices.'},
+  {cat:'nonveg-starters', veg:false, name:'Mamsam Neyi Vepudu', price:'£8.99', heat:2, leaf:false, must:false, desc:'Spicy, tender mutton roasted in rich ghee with traditional South Indian spices and cashews.'},
+  {cat:'nonveg-starters', veg:false, name:'Gunturu Gongura Mamsam Vepudu', price:'£9.99', heat:2, leaf:true, must:true, desc:'Pan fried mutton, tangy and spiced.'},
+  {cat:'nonveg-starters', veg:false, name:'Homestyle Tawa Mamsam', price:'£8.99', heat:2, leaf:false, must:true, desc:'Well-cooked mutton in home-style Indian spices.'},
+  {cat:'nonveg-starters', veg:false, name:'Andhra Style Prawn Pakodi', price:'£9.99', heat:2, leaf:false, must:false, desc:'Battered prawns with traditional spices, deep fried.'},
+  {cat:'nonveg-starters', veg:false, name:'Nellore Royyala Vepudu', price:'£9.99', heat:2, leaf:false, must:false, desc:'Pan fried prawns with chef special spices.'},
+  {cat:'nonveg-starters', veg:false, name:'Tawa Vanjaram Vepudu', price:'£9.99', heat:1, leaf:false, must:false, desc:'Fish marinated with spices and grilled to serve.'},
+
+  {cat:'veg-tandoori', veg:true, name:'Paneer Tikka', price:'£7.99', heat:1, leaf:false, must:false, desc:'Cottage cheese marinated in spiced yogurt and herbs, roasted in the tandoor with mint chutney and lemon.'},
+  {cat:'veg-tandoori', veg:true, name:'Mushroom Tikka', price:'£7.99', heat:1, leaf:false, must:false, desc:'Button mushrooms marinated in spiced yogurt and masalas, grilled smoky in the tandoor.'},
+  {cat:'veg-tandoori', veg:true, name:'Achari Paneer Tikka', price:'£8.99', heat:2, leaf:false, must:false, desc:'Paneer marinated in tangy pickling spices, roasted for a spicy achari twist.'},
+  {cat:'veg-tandoori', veg:true, name:'Achari Mushroom Tikka', price:'£8.99', heat:2, leaf:false, must:false, desc:'Mushrooms in a tangy pickling-spice yogurt blend, grilled with a signature achari kick.'},
+
+  {cat:'nonveg-tandoori', veg:false, name:'Peri Peri Tandoori Wings', price:'£7.99', heat:3, leaf:false, must:false, desc:'Chicken wings in a fiery peri peri marinade, roasted smoky and juicy in the tandoor.'},
+  {cat:'nonveg-tandoori', veg:false, name:'Chicken Tikka', price:'£7.99', heat:1, leaf:false, must:false, desc:'Boneless chicken marinated in spiced yogurt and herbs, tandoor roasted, served with mint chutney and lemon.'},
+  {cat:'nonveg-tandoori', veg:false, name:'Tangdi Kebab', price:'£6.99', heat:1, leaf:false, must:false, desc:'Chicken drumsticks in yogurt and aromatic spices, slow-roasted for a melt-in-the-mouth finish.'},
+  {cat:'nonveg-tandoori', veg:false, name:'Tandoori Chicken (Half / Full)', price:'£8.99 / £17', heat:1, leaf:false, must:false, desc:'Whole chicken marinated overnight in spiced yogurt, garlic and ginger, roasted and served sizzling.'},
+  {cat:'nonveg-tandoori', veg:false, name:'Tandoori King Prawn', price:'£9.99', heat:1, leaf:false, must:false, desc:'King prawns in yogurt, garlic and tandoori spices, grilled to a juicy, mildly spiced finish.'},
+
+  {cat:'nonveg-curries', veg:false, name:'Tomato Guddu Curry / Pulsu', price:'£8.99', heat:1, leaf:false, must:false, desc:'Boiled eggs in marinated tomato and spices, or tangy tamarind tomato with egg on top.'},
+  {cat:'nonveg-curries', veg:false, name:'Chettinadu Chicken Curry', price:'£9.99', heat:2, leaf:false, must:true, desc:'Chicken cooked to the special heritage Chettiars recipe.'},
+  {cat:'nonveg-curries', veg:false, name:'Andhra Chicken Curry (Bone & Boneless)', price:'£8.49 / £8.99', heat:2, leaf:false, must:false, desc:'Poultry chicken cooked in South Indian heritage recipes.'},
+  {cat:'nonveg-curries', veg:false, name:'Country Lamb in Indian Style', price:'£9.99', heat:2, leaf:false, must:false, desc:'Lamb cooked desi style with Indian spices.'},
+  {cat:'nonveg-curries', veg:false, name:'Miryala Mamsam Kura', price:'£9.99', heat:2, leaf:false, must:false, desc:'Lamb cooked in pepper and spices.'},
+  {cat:'nonveg-curries', veg:false, name:'Rajamundary Royalu Iguru', price:'£10.99', heat:2, leaf:false, must:false, desc:'Prawn curry with an impressive range of spices.'},
+  {cat:'nonveg-curries', veg:false, name:'Gongura Royyalu', price:'£11.99', heat:2, leaf:true, must:false, desc:'Prawns fried partially, then cooked with fried gongura leaves — an Andhra special.'},
+  {cat:'nonveg-curries', veg:false, name:'Peethala Vepudu', price:'£12.99', heat:3, leaf:false, must:false, desc:'A bold, fiery crab delicacy, best paired with hot steamed rice.'},
+  {cat:'nonveg-curries', veg:false, name:'Nellore Chapala Pulsu Masala', price:'£10.99', heat:2, leaf:false, must:false, desc:'Popular Andhra fish curry with onions, tomatoes and pulusu masala in a fiery tamarind sauce.'},
+
+  {cat:'veg-curries', veg:true, name:'Tomato Kaju Masala', price:'£8.99', heat:1, leaf:false, must:false, desc:'Roasted cashew nuts in a spicy, creamy tomato and onion sauce.'},
+  {cat:'veg-curries', veg:true, name:'Ulli Karam Vankaya', price:'£9.49', heat:2, leaf:false, must:true, desc:'Eggplant cooked on an onion base for a richer curry.'},
+  {cat:'veg-curries', veg:true, name:'Paneer Kurma', price:'£9.49', heat:0, leaf:false, must:false, desc:'Paneer cooked in a red and white creamy sauce with butter.'},
+  {cat:'veg-curries', veg:true, name:'Dhaba Style Mushroom Masala', price:'£8.99', heat:2, leaf:false, must:false, desc:'Mushrooms cooked with spicy masala, desi style.'},
+  {cat:'veg-curries', veg:true, name:'Nizami Handi', price:'£8.99', heat:1, leaf:false, must:false, desc:'A hearty vegetarian dish cooked in a sealed clay pot, the handi.'},
+  {cat:'veg-curries', veg:true, name:'Dhal Thadka', price:'£7.99', heat:1, leaf:false, must:false, desc:'Classic Indian lentils with aromatic spices and ghee.'},
+
+  {cat:'veg-biryani', veg:true, name:'Bagara Buvva', price:'£6.99', heat:0, leaf:false, must:false, desc:'Aromatic basmati rice cooked with spices to pair with any curry.'},
+  {cat:'veg-biryani', veg:true, name:'Guthi Vankayi Pulao', price:'£9.49', heat:1, leaf:false, must:false, desc:'Aromatic jeera samba rice cooked with eggplant and required spices.'},
+  {cat:'veg-biryani', veg:true, name:'Gongura Mushroom Biryani', price:'£10.29', heat:1, leaf:true, must:false, desc:'Mushroom blended with iron-rich gongura leaves, cooked with basmati rice on low flame.'},
+  {cat:'veg-biryani', veg:true, name:'Pachimirchi Panner Biryani', price:'£9.99', heat:2, leaf:false, must:false, desc:'Creamy paneer meets the fiery heat of green chillies in this biryani.'},
+  {cat:'veg-biryani', veg:true, name:'Kakinada Kaju Biryani', price:'£9.99', heat:1, leaf:false, must:false, desc:'Aromatic rice topped with flavourful kaju curry, chef special recipe.'},
+
+  {cat:'nonveg-biryani', veg:false, name:'Egg Biryani', price:'£7.99', heat:1, leaf:false, must:false, desc:'Biryani rice with added egg and spices.'},
+  {cat:'nonveg-biryani', veg:false, name:'Hyderabadi Chicken Dum Biryani', price:'£9.99', heat:1, leaf:false, must:false, desc:'Rice and meat cooked in traditional Nizami style.'},
+  {cat:'nonveg-biryani', veg:false, name:'Andhra Chicken Fry Piece Biryani', price:'£10.49', heat:2, leaf:false, must:true, desc:'Flavoured biryani rice served with fried chicken curry.'},
+  {cat:'nonveg-biryani', veg:false, name:'Raju Gari Kodi Pulao', price:'£12.99', heat:1, leaf:false, must:true, desc:'Aromatic jeera samba rice cooked with chicken in low steam.'},
+  {cat:'nonveg-biryani', veg:false, name:'Nellore Mamsam Pulao', price:'£11.99', heat:1, leaf:false, must:false, desc:'Aromatic jeera samba rice cooked with lamb in low steam.'},
+  {cat:'nonveg-biryani', veg:false, name:'Gongura Mutton Biryani', price:'£12.99', heat:2, leaf:true, must:true, desc:'Lamb and gongura mix with spices and aromatic long grain rice.'},
+  {cat:'nonveg-biryani', veg:false, name:'Potlam Keema Biryani', price:'£13.49', heat:2, leaf:false, must:false, desc:'Chef special — minced lamb curry and spices with long grain rice, sealed in a leaf or omelette.'},
+  {cat:'nonveg-biryani', veg:false, name:'Rajamundary Royala Pulao', price:'£13.49', heat:1, leaf:false, must:false, desc:'Fried prawns, spices and jeera samba rice cooked with baby onions in low steam.'},
+
+  {cat:'wok', veg:true, name:'Veg Fried Rice', price:'£7.99', heat:1, leaf:false, must:false, desc:'Burnt garlic veg fried rice — with paneer or mushroom add-ons available.'},
+  {cat:'wok', veg:false, name:'Egg Fried Rice / Noodles', price:'£7.99', heat:1, leaf:false, must:false, desc:'Wok-tossed Asian-style preparation with egg.'},
+  {cat:'wok', veg:false, name:'Bandi Style Egg / Chicken Fried Rice / Noodles', price:'£8.79', heat:1, leaf:false, must:false, desc:'Wok-tossed with Indian style spices, with choice of add-ons.'},
+  {cat:'wok', veg:false, name:'Burnt Garlic Chicken Fried Rice / Noodles', price:'£8.79', heat:1, leaf:false, must:false, desc:'Wok-tossed Asian style with fried garlic added and topped on.'},
+
+  {cat:'rice', veg:true, name:'Ruchikara Annam', price:'£4.99', heat:0, leaf:false, must:false, desc:'Aromatic basmati rice infused with subtle spices and herbs.'},
+  {cat:'rice', veg:true, name:'Jeera Rice', price:'£5.99', heat:1, leaf:false, must:false, desc:'Long grain rice wok-tossed with chilli, jeera and curry leaves.'},
+  {cat:'rice', veg:true, name:'Sambar Rice', price:'£6.99', heat:1, leaf:false, must:false, desc:'Veggies and lentils with rice, cooked together as a quick fix meal.'},
+  {cat:'rice', veg:true, name:'Sambar Rice with Aloo Fry', price:'£8.99', heat:1, leaf:false, must:false, desc:'Traditional South Indian lentil-rice with vegetables, served with crispy spiced potato fry.'},
+  {cat:'rice', veg:false, name:'Chicken Sambar Rice', price:'£9.99', heat:1, leaf:false, must:false, desc:'Chicken fry topped with veggies and lentils cooked together with rice.'},
+  {cat:'rice', veg:true, name:'Daddojanam', price:'£5.99', heat:0, leaf:false, must:false, desc:'Steamed rice mixed with plain yogurt, spices and herbs.'},
+  {cat:'rice', veg:true, name:'Plain Rice', price:'£3.29', heat:0, leaf:false, must:false, desc:'Steamed plain rice, the classic pairing for any curry.'},
+
+  {cat:'breads', veg:true, name:'Plain Naan', price:'£2.29', heat:0, leaf:false, must:false, desc:'Soft, tandoor-baked leavened flatbread.'},
+  {cat:'breads', veg:true, name:'Garlic Naan', price:'£3.49', heat:0, leaf:false, must:false, desc:'Fluffy tandoor-baked flatbread topped with fragrant roasted garlic.'},
+  {cat:'breads', veg:true, name:'Butter Naan', price:'£3.29', heat:0, leaf:false, must:false, desc:'Soft tandoor-baked flatbread brushed with golden melted butter.'},
+  {cat:'breads', veg:true, name:'Coriander Naan', price:'£3.49', heat:0, leaf:false, must:false, desc:'Tandoor-baked flatbread topped with fresh coriander, brushed with butter.'},
+  {cat:'breads', veg:true, name:'Tandoori Roti (Plain)', price:'£2.79', heat:0, leaf:false, must:false, desc:'Whole wheat flatbread baked in the tandoor until softly charred.'},
+  {cat:'breads', veg:true, name:'Tandoori Roti (with Butter)', price:'£2.99', heat:0, leaf:false, must:false, desc:'Tandoor-baked whole wheat roti brushed with melted butter.'},
+
+  {cat:'desserts', veg:true, name:'Pineapple Kesar', price:'£4.99', heat:0, leaf:false, must:false, desc:'Minced pineapple, sooji, ghee and sugar with added cardamom.'},
+  {cat:'desserts', veg:true, name:'Almond Shahi Tukda', price:'£6.49', heat:0, leaf:false, must:false, desc:'A royal Hyderabadi dessert — crunchy and silky bread toasted in ghee, topped with almonds.'},
+  {cat:'desserts', veg:true, name:'Gulab Jamun / with Ice-Cream', price:'£3.49 / £4.49', heat:0, leaf:false, must:false, desc:'Soft golden-fried milk dumplings soaked in aromatic cardamom sugar syrup.'},
+
+  {cat:'beverages', veg:true, name:'Dry Fruit Lassi', price:'£5.49', heat:0, leaf:false, must:false, desc:'Yogurt with sugar and seasonal dry fruits, topped with cherries.'},
+  {cat:'beverages', veg:true, name:'Rajamundry Rose Milk / with Ice-Cream', price:'£4.99 / £5.99', heat:0, leaf:false, must:false, desc:'Rose-flavoured creamy milk dessert drink with a South Indian twist.'},
+  {cat:'beverages', veg:true, name:'Mango Lassi', price:'£4.49', heat:0, leaf:false, must:false, desc:'Classic sweet yogurt mango drink.'},
+  {cat:'beverages', veg:true, name:'Coke / Diet Coke / Pepsi / Fanta / Sprite', price:'£1.99', heat:0, leaf:false, must:false, desc:'Classic soft drinks, chilled.'},
+  {cat:'beverages', veg:true, name:'Thumsup / Frooti', price:'£2.49', heat:0, leaf:false, must:false, desc:'Fan-favourite Indian soft drinks.'},
+];
+
+const chiliSVG = (filled) => `<svg class="icon-chili" viewBox="0 0 24 24" fill="none"><path d="M12 4c2 2.5 4 4.5 4 7.5A4 4 0 1112 11.5c0-3 2-5 0-7.5z" fill="${filled ? '#c2452a' : '#3a2c1e'}"/></svg>`;
+const leafSVG = `<svg class="icon-leaf" viewBox="0 0 24 24" fill="none"><path d="M4 20c8-1 14-7 15-15-8 1-14 7-15 15z" fill="#7f9a4c"/></svg>`;
+
+function heatDots(level){
+  let s = '<span class="heat-dots" title="Heat level ' + level + ' of 3">';
+  for(let i=1;i<=3;i++){ s += chiliSVG(i<=level); }
+  return s + '</span>';
+}
+
+// Legend icons
+document.getElementById('legendMild').innerHTML = [1,0,0].map(chiliSVG).join('');
+document.getElementById('legendWarm').innerHTML = [1,0,0].map(chiliSVG).join('');
+document.getElementById('legendSpiced').innerHTML = [1,1,0].map(chiliSVG).join('');
+document.getElementById('legendFiery').innerHTML = [1,1,1].map(chiliSVG).join('');
+document.getElementById('legendLeaf').innerHTML = leafSVG;
+
+function mustCard(d){
+  const catLabel = CATS.find(c => c.id === d.cat)?.label || '';
+  return `
+  <div class="must-card">
+    <div class="stamp">Must<br>Try</div>
+    <div class="cat mono">${catLabel}</div>
+    <h3>${d.name}</h3>
+    <p>${d.desc}</p>
+    <div class="price mono">${d.price}</div>
+  </div>`;
+}
+const mustScrollEl = document.getElementById('mustScroll');
+function renderMustTry(){
+  const picks = DISHES.filter(d => d.must);
+  mustScrollEl.innerHTML = picks.length
+    ? picks.map(mustCard).join('')
+    : '<div class="empty-state">No Must Try picks selected for today.</div>';
+}
+renderMustTry();
+
+// ================= Category icon thumbnails (illustrative — swap in real dish photos any time) =================
+// Each dish-thumb below has a data-cat attribute so real photos can be dropped in later:
+// just replace the <svg> inside .dish-thumb with <img src="your-photo.jpg" alt="Dish name">
+const CAT_ICONS = {
+  'veg-starters': `<svg viewBox="0 0 24 24" fill="none"><path d="M4 20c8-1 14-7 15-15-8 1-14 7-15 15z" fill="#7f9a4c"/></svg>`,
+  'nonveg-starters': `<svg viewBox="0 0 24 24" fill="none"><path d="M14 3c3 0 6 3 6 7 0 5-4 8-6 11-1-1-2-2-2-4a2 2 0 10-4 0c0-2 1-4 3-6-2 0-4-1-4-4 0-3 3-4 4-3 0-2 1-1 3-1z" fill="#c2452a"/></svg>`,
+  'veg-tandoori': `<svg viewBox="0 0 24 24" fill="none" stroke="#cf9a45" stroke-width="1.6"><line x1="3" y1="12" x2="21" y2="12"/><circle cx="7" cy="12" r="2" fill="#7f9a4c" stroke="none"/><circle cx="12" cy="12" r="2" fill="#cf9a45" stroke="none"/><circle cx="17" cy="12" r="2" fill="#7f9a4c" stroke="none"/></svg>`,
+  'nonveg-tandoori': `<svg viewBox="0 0 24 24" fill="none"><path d="M12 3c2 3 4 5 4 8a4 4 0 11-8 0c0-3 2-5 4-8z" fill="#c2452a"/></svg>`,
+  'nonveg-curries': `<svg viewBox="0 0 24 24" fill="none" stroke="#c2452a" stroke-width="1.6"><path d="M4 11h16a8 8 0 01-16 0z" fill="none"/><path d="M9 4c0 1.5-1 1.5-1 3M13 4c0 1.5-1 1.5-1 3" stroke-linecap="round"/></svg>`,
+  'veg-curries': `<svg viewBox="0 0 24 24" fill="none" stroke="#7f9a4c" stroke-width="1.6"><path d="M4 11h16a8 8 0 01-16 0z" fill="none"/><path d="M9 4c0 1.5-1 1.5-1 3M13 4c0 1.5-1 1.5-1 3" stroke-linecap="round"/></svg>`,
+  'veg-biryani': `<svg viewBox="0 0 24 24" fill="none" stroke="#cf9a45" stroke-width="1.6"><path d="M4 12h16a8 8 0 01-16 0z"/><path d="M8 12V8M12 12V6M16 12V8" stroke-linecap="round"/></svg>`,
+  'nonveg-biryani': `<svg viewBox="0 0 24 24" fill="none" stroke="#c2452a" stroke-width="1.6"><path d="M4 12h16a8 8 0 01-16 0z"/><path d="M8 12V8M12 12V6M16 12V8" stroke-linecap="round"/></svg>`,
+  'wok': `<svg viewBox="0 0 24 24" fill="none" stroke="#cf9a45" stroke-width="1.6"><path d="M3 11h18a7 7 0 01-14 0" /><path d="M4 11L2 8M20 11l2-3" stroke-linecap="round"/></svg>`,
+  'rice': `<svg viewBox="0 0 24 24" fill="none" stroke="#cf9a45" stroke-width="1.6"><path d="M4 12h16a8 8 0 01-16 0z"/></svg>`,
+  'breads': `<svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12" rx="9" ry="6" fill="#cf9a45" opacity="0.85"/></svg>`,
+  'desserts': `<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="6" fill="#cf9a45"/><path d="M9 8c0-2 1-3 1-4M14 8c0-2 1-3 1-4" stroke="#cf9a45" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  'beverages': `<svg viewBox="0 0 24 24" fill="none" stroke="#7f9a4c" stroke-width="1.6"><path d="M6 3h12l-1.5 15a2 2 0 01-2 2h-5a2 2 0 01-2-2L6 3z"/><path d="M6 8h12" /></svg>`,
+};
+
+// ================= Category tabs + content =================
+const tabsEl = document.getElementById('menuTabs');
+const contentEl = document.getElementById('menuContent');
+let menuManageMode = false;
+
+tabsEl.innerHTML = CATS.map((c,i) => `<button data-cat="${c.id}" class="${i===0?'active':''}">${c.label}</button>`).join('');
+
+function renderMenuContent(){
+  contentEl.innerHTML = CATS.map((c,i) => {
+    const items = [];
+    DISHES.forEach((d, idx) => { if(d.cat === c.id) items.push({d, idx}); });
+    const rows = items.map(({d, idx}) => `
+      <div class="dish-row" data-index="${idx}" data-diet="${d.veg ? 'veg':'nonveg'}" data-name="${d.name.toLowerCase()}" data-desc="${d.desc.toLowerCase()}">
+        <div class="dish-thumb" data-cat="${c.id}">${CAT_ICONS[c.id] || ''}</div>
+        <div class="dish-body">
+          <div class="row-top">
+            <div class="name"><span class="diet-dot ${d.veg?'':'nonveg'}"></span>${d.name}</div>
+            <div class="price mono">${d.price}</div>
+          </div>
+          <p class="desc">${d.desc}</p>
+          <div class="meta">
+            ${heatDots(d.heat)}
+            ${d.leaf ? leafSVG : ''}
+            ${d.must ? '<span class="must-flag">Must Try</span>' : ''}
+            ${menuManageMode ? `
+              <button class="dish-edit-btn" data-index="${idx}" type="button">Edit</button>
+              <button class="dish-remove-btn" data-index="${idx}" type="button" aria-label="Remove dish">&times;</button>
+            ` : ''}
+          </div>
+        </div>
+      </div>`).join('');
+    return `
+    <div class="menu-category ${c.id === activeCat ? 'active':''}" id="cat-${c.id}" data-cat="${c.id}">
+      <div class="cat-head">
+        <h3>${c.label}</h3>
+        <span class="count mono">${items.length} dishes</span>
+      </div>
+      <div class="dish-list">${rows || '<div class="empty-state">No dishes in this category yet.</div>'}</div>
+      <div class="empty-state" hidden>No dishes here match your filters.</div>
+    </div>`;
+  }).join('');
+
+  if(menuManageMode){
+    contentEl.querySelectorAll('.dish-edit-btn').forEach(btn => {
+      btn.addEventListener('click', () => editDish(Number(btn.dataset.index)));
+    });
+    contentEl.querySelectorAll('.dish-remove-btn').forEach(btn => {
+      btn.addEventListener('click', () => removeDish(Number(btn.dataset.index)));
+    });
+  }
+}
+
+// ================= Tap a category: show that section only =================
+let activeCat = CATS[0].id;
+
+function showCategory(catId, {scroll=true} = {}){
+  activeCat = catId;
+  tabsEl.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.cat === activeCat));
+  document.querySelectorAll('.menu-category').forEach(cat => {
+    cat.classList.toggle('active', cat.dataset.cat === activeCat);
+  });
+  if(scroll) contentEl.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+tabsEl.addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if(!btn) return;
+  showCategory(btn.dataset.cat);
+});
+
+renderMenuContent();
+
+// ================= Filtering (search + veg/non-veg) — search works across every category =================
+let activeDiet = 'all';
+let query = '';
+
+function applyFilters(){
+  if(query){
+    // Find every dish that matches, across all categories
+    const matchingCats = new Set();
+    DISHES.forEach(d => {
+      const matchDiet = activeDiet === 'all' || (d.veg ? 'veg' : 'nonveg') === activeDiet;
+      const matchQuery = d.name.toLowerCase().includes(query) || d.desc.toLowerCase().includes(query);
+      if(matchDiet && matchQuery) matchingCats.add(d.cat);
+    });
+    // If the currently open category has no match but another one does, jump there automatically
+    if(matchingCats.size && !matchingCats.has(activeCat)){
+      showCategory(matchingCats.values().next().value);
+    }
+  }
+
+  const cat = document.getElementById('cat-' + activeCat);
+  if(!cat) return;
+  let visible = 0;
+  cat.querySelectorAll('.dish-row').forEach(row => {
+    const matchDiet = activeDiet === 'all' || row.dataset.diet === activeDiet;
+    const matchQuery = !query || row.dataset.name.includes(query) || row.dataset.desc.includes(query);
+    const show = matchDiet && matchQuery;
+    row.classList.toggle('hidden', !show);
+    row.classList.toggle('search-hit', show && !!query);
+    if(show) visible++;
+  });
+  cat.querySelector('.empty-state').hidden = visible !== 0;
+}
+
+document.getElementById('dietToggle').addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if(!btn) return;
+  document.querySelectorAll('#dietToggle button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeDiet = btn.dataset.diet;
+  applyFilters();
+});
+
+document.getElementById('search').addEventListener('input', e => {
+  query = e.target.value.trim().toLowerCase();
+  applyFilters();
+});
+
+
+// ================= Open / Closed status (matches the visitor's own device clock) =================
+// day keys follow JS Date.getDay(): 0=Sunday ... 6=Saturday. Minutes are counted from midnight.
+const OPEN_SCHEDULE = {
+  0: {open: 12*60, close: 23*60},        // Sunday    12pm–11pm
+  1: {open: 12*60, close: 23*60},        // Monday    12pm–11pm
+  2: null,                               // Tuesday   closed
+  3: {open: 12*60, close: 23*60},        // Wednesday 12pm–11pm
+  4: {open: 12*60, close: 23*60},        // Thursday  12pm–11pm
+  5: {open: 12*60, close: 24*60},        // Friday    12pm–12am
+  6: {open: 12*60, close: 24*60},        // Saturday  12pm–12am
+};
+const DAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+function formatClock(mins){
+  const total = ((mins % 1440) + 1440) % 1440;
+  let h = Math.floor(total / 60);
+  const m = total % 60;
+  const period = h >= 12 ? 'pm' : 'am';
+  let h12 = h % 12; if(h12 === 0) h12 = 12;
+  return h12 + (m ? ':' + String(m).padStart(2,'0') : '') + period;
+}
+
+function updateOpenStatus(){
+  const badge = document.getElementById('openStatus');
+  if(!badge || badge.dataset.dismissed === 'true') return;
+
+  const now = new Date();
+  const day = now.getDay();
+  const minutes = now.getHours() * 60 + now.getMinutes();
+  const today = OPEN_SCHEDULE[day];
+  const isOpen = !!today && minutes >= today.open && minutes < today.close;
+
+  let html = '';
+  if(isOpen){
+    const closeLabel = today.close === 1440 ? 'midnight' : formatClock(today.close);
+    html = `<span class="status-dot"></span><span class="status-label">Open now</span><span class="status-sub">until ${closeLabel}</span>`;
+    badge.className = 'open-status is-open';
+  } else {
+    // find the next day (including possibly later today) that has hours
+    let next = null;
+    for(let i = 0; i <= 7; i++){
+      const d = (day + i) % 7;
+      const sched = OPEN_SCHEDULE[d];
+      if(!sched) continue;
+      if(i === 0 && minutes < sched.open){ next = {label:'today', open:sched.open}; break; }
+      if(i > 0){ next = {label: i === 1 ? 'tomorrow' : DAY_NAMES[d], open: sched.open}; break; }
+    }
+    const openLabel = next ? `opens ${next.label} ${formatClock(next.open)}` : '';
+    html = `<span class="status-dot"></span><span class="status-label">Closed now</span><span class="status-sub">${openLabel}</span>`;
+    badge.className = 'open-status is-closed';
+  }
+  html += `<button class="status-close" type="button" aria-label="Dismiss">&times;</button>`;
+  badge.innerHTML = html;
+}
+
+const openStatusBadge = document.getElementById('openStatus');
+if(openStatusBadge){
+  openStatusBadge.addEventListener('click', e => {
+    if(e.target.closest('.status-close')){
+      openStatusBadge.dataset.dismissed = 'true';
+      openStatusBadge.style.display = 'none';
+    }
+  });
+  updateOpenStatus();
+  setInterval(updateOpenStatus, 60000);
+}
+
+// ================= Hours display (grouped, generated from OPEN_SCHEDULE) =================
+const DAY_ORDER = [1,2,3,4,5,6,0]; // display Monday first through Sunday
+const DAY_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+function schedText(sched){
+  if(!sched) return 'Closed';
+  const closeLabel = sched.close === 1440 ? '12am' : formatClock(sched.close);
+  return `${formatClock(sched.open)} – ${closeLabel}`;
+}
+function schedEqual(a, b){
+  if(a === b) return true;
+  if(!a || !b) return false;
+  return a.open === b.open && a.close === b.close;
+}
+
+const hoursListEl = document.getElementById('hoursList');
+function renderHoursList(){
+  const groups = [];
+  let i = 0;
+  while(i < DAY_ORDER.length){
+    const d = DAY_ORDER[i];
+    const sched = OPEN_SCHEDULE[d];
+    let j = i;
+    while(j + 1 < DAY_ORDER.length && schedEqual(OPEN_SCHEDULE[DAY_ORDER[j + 1]], sched)) j++;
+    groups.push({from: DAY_ORDER[i], to: DAY_ORDER[j], sched});
+    i = j + 1;
+  }
+  hoursListEl.innerHTML = groups.map(g => {
+    const label = g.from === g.to ? DAY_NAMES[g.from] : `${DAY_NAMES[g.from]} – ${DAY_NAMES[g.to]}`;
+    return `<div class="hours-row"><span class="d">${label}</span><span class="t">${schedText(g.sched)}</span></div>`;
+  }).join('');
+}
+renderHoursList();
+
+// ================= Manage Hours (owner-only, same admin key as menu & offers) =================
+const hoursManageToggle = document.getElementById('hoursManageToggle');
+const hoursManage = document.getElementById('hoursManage');
+const hoursEditRows = document.getElementById('hoursEditRows');
+const hoursSaveBtn = document.getElementById('hoursSaveBtn');
+const getHoursCodeBtn = document.getElementById('getHoursCodeBtn');
+const hoursManageMsg = document.getElementById('hoursManageMsg');
+const hoursCodeOutput = document.getElementById('hoursCodeOutput');
+const hoursCodeText = document.getElementById('hoursCodeText');
+const copyHoursCodeBtn = document.getElementById('copyHoursCodeBtn');
+
+function timeOptions(selectedValue){
+  let opts = '';
+  for(let m = 0; m <= 1440; m += 30){
+    const label = m === 1440 ? '12:00am (midnight)' : formatClock(m);
+    opts += `<option value="${m}" ${m === selectedValue ? 'selected' : ''}>${label}</option>`;
+  }
+  return opts;
+}
+
+function renderHoursEditRows(){
+  hoursEditRows.innerHTML = DAY_ORDER.map(d => {
+    const sched = OPEN_SCHEDULE[d];
+    const closed = !sched;
+    const openVal = sched ? sched.open : 12*60;
+    const closeVal = sched ? sched.close : 23*60;
+    return `
+    <div class="hours-edit-row" data-day="${d}">
+      <span class="hours-day-label">${DAY_NAMES[d]}</span>
+      <select class="hours-open-select" data-day="${d}" ${closed ? 'disabled' : ''}>${timeOptions(openVal)}</select>
+      <span class="hours-to">to</span>
+      <select class="hours-close-select" data-day="${d}" ${closed ? 'disabled' : ''}>${timeOptions(closeVal)}</select>
+      <label class="hours-closed-label">
+        <input type="checkbox" class="hours-closed-check" data-day="${d}" ${closed ? 'checked' : ''}> Closed
+      </label>
+    </div>`;
+  }).join('');
+
+  hoursEditRows.querySelectorAll('.hours-closed-check').forEach(cb => {
+    cb.addEventListener('change', () => {
+      const row = cb.closest('.hours-edit-row');
+      row.querySelector('.hours-open-select').disabled = cb.checked;
+      row.querySelector('.hours-close-select').disabled = cb.checked;
+    });
+  });
+}
+
+function showHoursMsg(text){
+  hoursManageMsg.textContent = text;
+  hoursManageMsg.hidden = false;
+  setTimeout(() => { hoursManageMsg.hidden = true; }, 4000);
+}
+
+hoursManageToggle.addEventListener('click', () => {
+  const nowHidden = !hoursManage.hidden;
+  hoursManage.hidden = nowHidden;
+  hoursManageToggle.textContent = nowHidden ? '+ Manage hours' : '– Close manage panel';
+  if(!nowHidden) renderHoursEditRows();
+});
+
+hoursSaveBtn.addEventListener('click', () => {
+  hoursEditRows.querySelectorAll('.hours-edit-row').forEach(row => {
+    const d = Number(row.dataset.day);
+    const closed = row.querySelector('.hours-closed-check').checked;
+    if(closed){
+      OPEN_SCHEDULE[d] = null;
+    } else {
+      const open = Number(row.querySelector('.hours-open-select').value);
+      const close = Number(row.querySelector('.hours-close-select').value);
+      OPEN_SCHEDULE[d] = {open, close};
+    }
+  });
+  renderHoursList();
+  updateOpenStatus();
+  showHoursMsg('Hours updated in this preview — use "Get code" to make it permanent.');
+});
+
+function generateHoursCode(){
+  const lines = DAY_ORDER.slice().sort((a,b) => a-b).map(d => {
+    const sched = OPEN_SCHEDULE[d];
+    const comment = DAY_NAMES[d];
+    return sched
+      ? `  ${d}: {open: ${sched.open}, close: ${sched.close}},  // ${comment} — ${schedText(sched)}`
+      : `  ${d}: null,  // ${comment} — Closed`;
+  });
+  return `const OPEN_SCHEDULE = {\n${lines.join('\n')}\n};`;
+}
+
+getHoursCodeBtn.addEventListener('click', () => {
+  hoursCodeText.value = generateHoursCode();
+  hoursCodeOutput.hidden = false;
+  hoursCodeOutput.scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+
+copyHoursCodeBtn.addEventListener('click', async () => {
+  try{
+    await navigator.clipboard.writeText(hoursCodeText.value);
+    copyHoursCodeBtn.textContent = 'Copied!';
+    setTimeout(() => { copyHoursCodeBtn.textContent = 'Copy to clipboard'; }, 2000);
+  } catch(err){
+    hoursCodeText.select();
+    showHoursMsg('Couldn\'t auto-copy — text is selected, press Ctrl+C / Cmd+C.');
+  }
+});
+
+// ================= Header height (fixes sticky-offset glitches on all devices) =================
+const headerEl = document.getElementById('siteHeader');
+function setHeaderHeight(){
+  document.documentElement.style.setProperty('--header-h', headerEl.offsetHeight + 'px');
+}
+setHeaderHeight();
+window.addEventListener('resize', setHeaderHeight);
+window.addEventListener('orientationchange', setHeaderHeight);
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(setHeaderHeight); }
+
+// ================= Nav menu (hamburger everywhere; compact dropdown on tablet/desktop, full panel on mobile) =================
+const burger = document.getElementById('burger');
+const navlinks = document.getElementById('navlinks');
+
+function closeNav(){
+  navlinks.classList.remove('open');
+  burger.classList.remove('open');
+  burger.setAttribute('aria-expanded', false);
+}
+
+burger.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const open = navlinks.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+});
+navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+document.addEventListener('click', (e) => {
+  if(navlinks.classList.contains('open') && !navlinks.contains(e.target) && !burger.contains(e.target)){
+    closeNav();
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if(e.key === 'Escape' && navlinks.classList.contains('open')) closeNav();
+});
+
+// ================= Brand popup (tap the logo icon) =================
+const brandIconBtn = document.getElementById('brandIconBtn');
+const brandOverlay = document.getElementById('brandModalOverlay');
+const brandModal = document.getElementById('brandModal');
+const brandClose = document.getElementById('brandModalClose');
+
+function openBrandModal(){
+  brandOverlay.classList.add('open');
+  brandOverlay.setAttribute('aria-hidden', 'false');
+  brandClose.focus();
+  document.body.style.overflow = 'hidden';
+}
+function closeBrandModal(){
+  brandOverlay.classList.remove('open');
+  brandOverlay.setAttribute('aria-hidden', 'true');
+  brandIconBtn.focus();
+  document.body.style.overflow = '';
+}
+brandIconBtn.addEventListener('click', openBrandModal);
+brandClose.addEventListener('click', closeBrandModal);
+brandOverlay.addEventListener('click', e => { if(e.target === brandOverlay) closeBrandModal(); });
+document.addEventListener('keydown', e => {
+  if(e.key === 'Escape' && brandOverlay.classList.contains('open')) closeBrandModal();
+});
+
+// ================= Offers & Posters =================
+// Default sample posters — replace anytime via the "Manage offers" panel, or edit this array directly.
+let OFFERS = [
+  {img:null, title:'Weekday Lunch Special', detail:'20% off dine-in, Monday to Friday, 12pm–3pm'},
+  {img:null, title:'Book Your Wedding Catering', detail:'Menus built for parties of 50 to 500 guests'},
+];
+
+const OFFER_GRADIENTS = [
+  'linear-gradient(135deg, #c2452a, #8a6c3a)',
+  'linear-gradient(135deg, #7f9a4c, #34231a)',
+  'linear-gradient(135deg, #cf9a45, #c2452a)',
+  'linear-gradient(135deg, #8a6c3a, #221610)',
+];
+
+function escapeHtml(str){
+  const div = document.createElement('div');
+  div.textContent = str == null ? '' : str;
+  return div.innerHTML;
+}
+
+function generateOfferCode(){
+  const lines = OFFERS.map(o => {
+    const img = o.img && o.img.startsWith('data:') ? null : o.img; // strip local-only previews out of the exported code
+    return `  {img:${img ? JSON.stringify(img) : 'null'}, title:${JSON.stringify(o.title)}, detail:${JSON.stringify(o.detail || '')}},`;
+  });
+  return `let OFFERS = [\n${lines.join('\n')}\n];`;
+}
+
+const offersGrid = document.getElementById('offersGrid');
+let offersManageMode = false;
+
+function offerCardHtml(o, i){
+  return `
+    <div class="offer-card">
+      ${offersManageMode ? `<button class="offer-remove" data-i="${i}" type="button" aria-label="Remove this poster">&times;</button>` : ''}
+      <div class="offer-media ${o.img ? 'has-image' : 'placeholder'}" style="${o.img ? '' : 'background:' + OFFER_GRADIENTS[i % OFFER_GRADIENTS.length] + ';'}">
+        ${o.img ? `<img src="${o.img}" alt="${escapeHtml(o.title)}">` : `<span class="offer-ph-label">${escapeHtml(o.title)}</span>`}
+      </div>
+      <div class="offer-body">
+        <h3>${escapeHtml(o.title)}</h3>
+        ${o.detail ? `<p>${escapeHtml(o.detail)}</p>` : ''}
+      </div>
+    </div>`;
+}
+
+function renderOffers(){
+  offersGrid.classList.toggle('static', offersManageMode);
+
+  if(!OFFERS.length){
+    offersGrid.innerHTML = '<div class="empty-state">No offers posted right now — check back soon.</div>';
+    return;
+  }
+
+  if(offersManageMode){
+    // Manage mode: plain single-pass grid so indexes line up simply for editing/removal
+    offersGrid.innerHTML = OFFERS.map(offerCardHtml).join('');
+  } else {
+    // Display mode: duplicate the set once so the marquee can loop seamlessly (pauses on hover)
+    const once = OFFERS.map(offerCardHtml).join('');
+    offersGrid.innerHTML = OFFERS.length > 1 ? once + once : once;
+  }
+
+  if(offersManageMode){
+    offersGrid.querySelectorAll('.offer-remove').forEach(btn => {
+      btn.addEventListener('click', () => {
+        OFFERS.splice(Number(btn.dataset.i), 1);
+        renderOffers();
+        // Show the updated code right away so removal has a clear path to becoming permanent
+        offerCodeText.value = generateOfferCode();
+        offerCodeOutput.hidden = false;
+        showManageMsg('Removed from this preview. Copy the updated code below and paste it into the file to make the removal permanent.');
+        offerCodeOutput.scrollIntoView({behavior:'smooth', block:'nearest'});
+      });
+    });
+  }
+}
+renderOffers();
+
+// ---- Manage panel ----
+const offersManageToggle = document.getElementById('offersManageToggle');
+const menuManageToggle = document.getElementById('menuManageToggle');
+
+// Owner-only access: all four manage buttons are hidden from every visitor by default.
+// They only appear when the exact link is opened — bookmark it for yourself, don't share it publicly.
+// IMPORTANT: this key contains '&' and '#', which are reserved characters in URLs, so the link
+// itself must use the encoded forms %26 (for &) and %23 (for #) — see the chat for the exact link to bookmark.
+const ADMIN_KEY = '&manage#24';
+if(new URLSearchParams(window.location.search).get('manage') === ADMIN_KEY){
+  offersManageToggle.classList.add('visible');
+  menuManageToggle.classList.add('visible');
+  hoursManageToggle.classList.add('visible');
+}
+const offersManage = document.getElementById('offersManage');
+const offerImgUrl = document.getElementById('offerImgUrl');
+const offerFile = document.getElementById('offerFile');
+const offerTitle = document.getElementById('offerTitle');
+const offerDetail = document.getElementById('offerDetail');
+const addOfferBtn = document.getElementById('addOfferBtn');
+const getCodeBtn = document.getElementById('getCodeBtn');
+const manageMsg = document.getElementById('manageMsg');
+const offerCodeOutput = document.getElementById('offerCodeOutput');
+const offerCodeText = document.getElementById('offerCodeText');
+const copyCodeBtn = document.getElementById('copyCodeBtn');
+
+let pendingLocalPreview = null;
+
+offersManageToggle.addEventListener('click', () => {
+  const nowHidden = !offersManage.hidden;
+  offersManage.hidden = nowHidden;
+  offersManageMode = !nowHidden;
+  offersManageToggle.textContent = offersManageMode ? '– Close manage panel' : '+ Manage offers';
+  renderOffers();
+});
+
+offerFile.addEventListener('change', () => {
+  const file = offerFile.files[0];
+  if(!file) { pendingLocalPreview = null; return; }
+  const reader = new FileReader();
+  reader.onload = () => { pendingLocalPreview = reader.result; };
+  reader.readAsDataURL(file);
+});
+
+function showManageMsg(text){
+  manageMsg.textContent = text;
+  manageMsg.hidden = false;
+  setTimeout(() => { manageMsg.hidden = true; }, 4000);
+}
+
+addOfferBtn.addEventListener('click', () => {
+  const title = offerTitle.value.trim();
+  if(!title){
+    showManageMsg('Give the poster a title first.');
+    return;
+  }
+  const url = offerImgUrl.value.trim();
+  OFFERS.push({
+    img: url || pendingLocalPreview || null,
+    title,
+    detail: offerDetail.value.trim(),
+  });
+  renderOffers();
+  offerImgUrl.value = '';
+  offerFile.value = '';
+  offerTitle.value = '';
+  offerDetail.value = '';
+  pendingLocalPreview = null;
+  showManageMsg(url ? 'Poster added — use "Get code" below to make it permanent.' : 'Poster added as a preview. Use a hosted image URL instead before making it permanent.');
+});
+
+getCodeBtn.addEventListener('click', () => {
+  offerCodeText.value = generateOfferCode();
+  offerCodeOutput.hidden = false;
+  offerCodeOutput.scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+
+copyCodeBtn.addEventListener('click', async () => {
+  try{
+    await navigator.clipboard.writeText(offerCodeText.value);
+    copyCodeBtn.textContent = 'Copied!';
+    setTimeout(() => { copyCodeBtn.textContent = 'Copy to clipboard'; }, 2000);
+  } catch(err){
+    offerCodeText.select();
+    showManageMsg('Couldn\'t auto-copy — text is selected, press Ctrl+C / Cmd+C.');
+  }
+});
+
+// ================= Manage Menu (add / edit / remove dishes, tied into Must Try) =================
+const menuManage = document.getElementById('menuManage');
+const dishCategory = document.getElementById('dishCategory');
+const dishName = document.getElementById('dishName');
+const dishPrice = document.getElementById('dishPrice');
+const dishDesc = document.getElementById('dishDesc');
+const dishDiet = document.getElementById('dishDiet');
+const dishHeat = document.getElementById('dishHeat');
+const dishLeaf = document.getElementById('dishLeaf');
+const dishMust = document.getElementById('dishMust');
+const dishSubmitBtn = document.getElementById('dishSubmitBtn');
+const dishCancelBtn = document.getElementById('dishCancelBtn');
+const getMenuCodeBtn = document.getElementById('getMenuCodeBtn');
+const menuManageMsg = document.getElementById('menuManageMsg');
+const menuCodeOutput = document.getElementById('menuCodeOutput');
+const menuCodeText = document.getElementById('menuCodeText');
+const copyMenuCodeBtn = document.getElementById('copyMenuCodeBtn');
+const dishFormHeading = document.getElementById('dishFormHeading');
+
+dishCategory.innerHTML = CATS.map(c => `<option value="${c.id}">${c.label}</option>`).join('');
+
+let dishEditingIndex = null;
+
+function showMenuMsg(text){
+  menuManageMsg.textContent = text;
+  menuManageMsg.hidden = false;
+  setTimeout(() => { menuManageMsg.hidden = true; }, 4000);
+}
+
+function resetDishForm(){
+  dishEditingIndex = null;
+  dishCategory.value = activeCat;
+  dishName.value = '';
+  dishPrice.value = '';
+  dishDesc.value = '';
+  dishDiet.value = 'veg';
+  dishHeat.value = '0';
+  dishLeaf.checked = false;
+  dishMust.checked = false;
+  dishSubmitBtn.textContent = 'Add dish';
+  dishFormHeading.textContent = 'Add a dish';
+  dishCancelBtn.hidden = true;
+}
+
+function editDish(index){
+  const d = DISHES[index];
+  if(!d) return;
+  dishEditingIndex = index;
+  dishCategory.value = d.cat;
+  dishName.value = d.name;
+  dishPrice.value = d.price;
+  dishDesc.value = d.desc;
+  dishDiet.value = d.veg ? 'veg' : 'nonveg';
+  dishHeat.value = String(d.heat);
+  dishLeaf.checked = !!d.leaf;
+  dishMust.checked = !!d.must;
+  dishSubmitBtn.textContent = 'Update dish';
+  dishFormHeading.textContent = 'Edit dish';
+  dishCancelBtn.hidden = false;
+  menuManage.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function removeDish(index){
+  DISHES.splice(index, 1);
+  if(dishEditingIndex === index) resetDishForm();
+  renderMenuContent();
+  renderMustTry();
+  applyFilters();
+  menuCodeText.value = generateMenuCode();
+  menuCodeOutput.hidden = false;
+  showMenuMsg('Removed from this preview. Copy the updated code below and paste it into the file to make the removal permanent.');
+  menuCodeOutput.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+
+function generateMenuCode(){
+  const lines = DISHES.map(d =>
+    `  {cat:${JSON.stringify(d.cat)}, veg:${!!d.veg}, name:${JSON.stringify(d.name)}, price:${JSON.stringify(d.price)}, heat:${d.heat}, leaf:${!!d.leaf}, must:${!!d.must}, desc:${JSON.stringify(d.desc)}},`
+  );
+  return `const DISHES = [\n${lines.join('\n')}\n];`;
+}
+
+menuManageToggle.addEventListener('click', () => {
+  const nowHidden = !menuManage.hidden;
+  menuManage.hidden = nowHidden;
+  menuManageMode = !nowHidden;
+  menuManageToggle.textContent = menuManageMode ? '– Close manage panel' : '+ Manage menu';
+  if(menuManageMode) resetDishForm();
+  renderMenuContent();
+  applyFilters();
+});
+
+dishSubmitBtn.addEventListener('click', () => {
+  const name = dishName.value.trim();
+  if(!name){ showMenuMsg('Give the dish a name first.'); return; }
+  const dish = {
+    cat: dishCategory.value,
+    veg: dishDiet.value === 'veg',
+    name,
+    price: dishPrice.value.trim() || '£0.00',
+    heat: Number(dishHeat.value),
+    leaf: dishLeaf.checked,
+    must: dishMust.checked,
+    desc: dishDesc.value.trim(),
+  };
+  if(dishEditingIndex !== null){
+    DISHES[dishEditingIndex] = dish;
+    showMenuMsg('Dish updated in this preview — use "Get code" to make it permanent.');
+  } else {
+    DISHES.push(dish);
+    showMenuMsg('Dish added to this preview — use "Get code" to make it permanent.');
+  }
+  showCategory(dish.cat, {scroll:false});
+  renderMenuContent();
+  renderMustTry();
+  applyFilters();
+  resetDishForm();
+});
+
+dishCancelBtn.addEventListener('click', resetDishForm);
+
+getMenuCodeBtn.addEventListener('click', () => {
+  menuCodeText.value = generateMenuCode();
+  menuCodeOutput.hidden = false;
+  menuCodeOutput.scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+
+copyMenuCodeBtn.addEventListener('click', async () => {
+  try{
+    await navigator.clipboard.writeText(menuCodeText.value);
+    copyMenuCodeBtn.textContent = 'Copied!';
+    setTimeout(() => { copyMenuCodeBtn.textContent = 'Copy to clipboard'; }, 2000);
+  } catch(err){
+    menuCodeText.select();
+    showMenuMsg('Couldn\'t auto-copy — text is selected, press Ctrl+C / Cmd+C.');
+  }
+});
+
+// ================= Reveal on scroll =================
+const revealEls = document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add('in'));
+}
+
+// ================= Basic inspection deterrents (see note in chat — not real security) =================
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  const k = e.key ? e.key.toUpperCase() : '';
+  const blocked =
+    k === 'F12' ||
+    (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(k)) ||
+    (e.ctrlKey && k === 'U');
+  if(blocked) e.preventDefault();
+});
+</script>
+</body>
+</html>
